@@ -1160,8 +1160,9 @@ function openCartDrawer() {
 // passes through the card checkout, so it is reported as its own payment type
 // instead of a begin_checkout, and as the WhatsApp click Google Ads counts.
 function ga4WhatsAppOrder(where) {
-  // Both WhatsApp order buttons call this after their link, address included,
-  // has been built, so the message still carries it.
+  // The WhatsApp order buttons (shown only while card payment is switched off)
+  // call this after their link, address included, has been built, so the
+  // message still carries it.
   forgetShippingAddress();
   countFunnelCart('whatsapp_order', where);
   ga4CheckoutStep('add_payment_info', { payment_type: 'whatsapp' });
@@ -1214,9 +1215,12 @@ function _injectCartDrawer() {
       '</div>' +
       // Paying by card needs a delivery address, which only the checkout page
       // asks for, so this leads there rather than trying to start a payment
-      // from the drawer. It is the primary action when card payment is on:
-      // without it the only obvious button is WhatsApp, and the card route is
-      // hidden behind a "review order" link nobody reads as "pay".
+      // from the drawer.
+      //
+      // Card is the only way to check out. WhatsApp stays on the site for
+      // custom orders and questions (the floating chat button), but it is not a
+      // second checkout. The WhatsApp order button comes back only if card
+      // payment is switched off, so the cart is never left with no way to order.
       ((typeof PAYMENTS_ENABLED !== 'undefined' && PAYMENTS_ENABLED)
         // Root-relative on purpose. This drawer is injected on /he/ pages too,
         // and there is no /he/checkout.html - a relative link sends every
@@ -1225,15 +1229,11 @@ function _injectCartDrawer() {
         ? '<a href="/checkout.html" class="cart-pay-btn" onclick="closeCartDrawer()">' +
             _LOCK_SVG_SM + '<span data-t="cart_pay">Pay by card</span>' +
           '</a>'
-        : '') +
-      '<a id="cart-wa-checkout" href="#" target="_blank" rel="noopener noreferrer" class="cart-checkout-btn"' +
-         ' onclick="ga4WhatsAppOrder(\'cart_drawer\')">' +
-        _WA_SVG + '<span data-t="cart_checkout">Order on WhatsApp</span>' +
-      '</a>' +
-      // Redundant once the pay button leads to the same page.
-      ((typeof PAYMENTS_ENABLED !== 'undefined' && PAYMENTS_ENABLED)
-        ? ''
-        : '<a href="/checkout.html" class="cart-view-full-btn" onclick="closeCartDrawer()" data-t="cart_review">Review order →</a>') +
+        : '<a id="cart-wa-checkout" href="#" target="_blank" rel="noopener noreferrer" class="cart-checkout-btn"' +
+             ' onclick="ga4WhatsAppOrder(\'cart_drawer\')">' +
+            _WA_SVG + '<span data-t="cart_checkout">Order on WhatsApp</span>' +
+          '</a>' +
+          '<a href="/checkout.html" class="cart-view-full-btn" onclick="closeCartDrawer()" data-t="cart_review">Review order →</a>') +
     '</div>';
   document.body.appendChild(drawer);
 }

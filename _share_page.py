@@ -102,8 +102,7 @@ TEXT = {
                           "בכל פריט יש תמונות ומחיר, ואפשר להזמין ישירות באתר.",
         "msg_shop": "שלום! כל העבודות של שרמן ארט וורקס נמצאות עכשיו באתר, עם תמונות ומחירים, "
                     "ואפשר להזמין ישירות 👇\n{url}",
-        "msg_order": "איך מזמינים? בוחרים פריט באתר, מוסיפים לעגלה ומשלמים בכרטיס אשראי, "
-                     "או שולחים את ההזמנה בוואטסאפ ישירות מהעגלה. "
+        "msg_order": "איך מזמינים? בוחרים פריט באתר, מוסיפים לעגלה ומשלמים בכרטיס אשראי. "
                      "משלוח בישראל ₪35 (לחו\"ל $45), או איסוף עצמי מהגלריה בקרני שומרון.\n{url}",
         "msg_custom": "לעבודה בהזמנה אישית אפשר לספר לסטודיו כאן מה חשוב לכם, "
                       "ויחזרו אליכם עם הצעה 👇\n{url}",
@@ -139,8 +138,7 @@ TEXT = {
                           "Every piece has photos and a price, and you can order right on the site.",
         "msg_shop": "Hi! All of Sherman Art Works' pieces are on the website now, with photos and prices, "
                     "and you can order right there:\n{url}",
-        "msg_order": "How to order: pick a piece on the site, add it to the cart and pay by card, "
-                     "or send the order on WhatsApp straight from the cart. "
+        "msg_order": "How to order: pick a piece on the site, add it to the cart and pay by card. "
                      "Shipping is ₪35 in Israel and $45 abroad, or you can pick it up at the gallery in Karnei Shomron.\n{url}",
         "msg_custom": "For a custom piece, tell the studio what you have in mind here and they'll get back to you "
                       "with a quote:\n{url}",

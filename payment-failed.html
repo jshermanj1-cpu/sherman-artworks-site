@@ -152,7 +152,7 @@
 </footer>
 
 <script src="js/site.js?v=20261122a"></script>
-<script src="js/cart.js?v=20261117a"></script>
+<script src="js/cart.js?v=20261202a"></script>
 <script>
   const T_PAGE = {
     en: {
@@ -161,8 +161,9 @@
       fail_title:    'Your payment was not completed',
       fail_body:     'Nothing has been charged and your cart is exactly as you left it. This usually means the payment was canceled or the card was declined.',
       fail_retry:    'Back to cart',
-      fail_help:     'If you would rather not pay by card, you can send the same order straight to us on WhatsApp and we will take it from there.',
-      fail_contact:  'Order on WhatsApp',
+      fail_help:     'You can try again with the same card or another one. If it keeps failing, message us on WhatsApp and we will help.',
+      fail_contact:  'Message us on WhatsApp',
+      fail_wa_text:  'Hi, I had a problem paying for my order on the website.',
       fail_reason:   'Reason given',
       fail_declined: 'The card was declined by the issuer.',
       fail_generic:  'The payment did not go through.',
@@ -174,8 +175,9 @@
       fail_title:    'התשלום לא הושלם',
       fail_body:     'לא בוצע חיוב והעגלה נשארה בדיוק כפי שהייתה. בדרך כלל זה אומר שהתשלום בוטל או שהכרטיס נדחה.',
       fail_retry:    'חזרה לעגלה',
-      fail_help:     'אם אתם מעדיפים לא לשלם בכרטיס, אפשר לשלוח לנו את אותה הזמנה ישירות ב-WhatsApp ואנחנו נמשיך מכאן.',
-      fail_contact:  'הזמינו ב-WhatsApp',
+      fail_help:     'אפשר לנסות שוב עם אותו כרטיס או עם כרטיס אחר. אם זה ממשיך להיכשל, כתבו לנו ב-WhatsApp ונעזור.',
+      fail_contact:  'שלחו לנו הודעה ב-WhatsApp',
+      fail_wa_text:  'היי, הייתה לי בעיה בתשלום על ההזמנה באתר.',
       fail_reason:   'הסיבה שהתקבלה',
       fail_declined: 'הכרטיס נדחה על ידי חברת האשראי.',
       fail_generic:  'התשלום לא עבר.',
@@ -210,7 +212,8 @@
       '<p class="payment-note">' + escapeHtml(t.fail_help) + '</p>' +
       '<div class="payment-actions">' +
         '<a class="btn-gold" href="checkout.html">' + escapeHtml(t.fail_retry) + '</a>' +
-        '<a class="payment-link" href="' + escapeAttr(buildCheckoutWaLink()) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(t.fail_contact) + '</a>' +
+        // A chat for help, not the cart sent as a WhatsApp order: checkout is card only.
+        '<a class="payment-link" href="' + escapeAttr('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(t.fail_wa_text)) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(t.fail_contact) + '</a>' +
       '</div>';
   }
 
