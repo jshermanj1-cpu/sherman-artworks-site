@@ -27,7 +27,7 @@ similar suffix to a product with one sellable configuration.
 | Category | Code | Next unassigned number |
 |---|---:|---:|
 | Candlesticks | `CS` | `035` |
-| Horn Goblets | `HG` | `004` |
+| Horns & Horn Goblets | `HG` | `019` |
 | Kiddush Cups | `KC` | `039` |
 | Trays & Bowls | `TB` | `016` |
 | Mezuzahs | `MZ` | `005` |
@@ -162,13 +162,30 @@ configurations. They are permanent once migrated into the product data.
 | `SAW-CS-033` | `double-sided-dark-turquoise-gold-candlesticks` | Gold-Tone Dark Turquoise Double-Sided Glass Candlesticks | None |
 | `SAW-CS-034` | `double-sided-blue-gold-candlesticks` | Gold-Tone Blue Double-Sided Glass Candlesticks | None |
 
-### Horn Goblets (`HG`)
+### Horns & Horn Goblets (`HG`)
+
+The three original pieces were retired on 2026-12-02 when the collection was relaunched as Horns & Horn Goblets. They stay in `data/products.json` with `"active": false`, so their SKUs remain on record and are never reused (rule 9); new pieces start at `SAW-HG-004`.
 
 | Base SKU | Product ID | Product | Size suffixes |
 |---|---|---|---|
-| `SAW-HG-001` | `jerusalem-wine-horn` | Jerusalem Wine Horn | None |
-| `SAW-HG-002` | `lion-of-judah-goblet` | Lion of Judah Goblet | None |
-| `SAW-HG-003` | `menorah-goblet` | Menorah Goblet | None |
+| `SAW-HG-001` | `jerusalem-wine-horn` | Jerusalem Wine Horn (retired 2026-12-02) | None |
+| `SAW-HG-002` | `lion-of-judah-goblet` | Lion of Judah Goblet (retired 2026-12-02) | None |
+| `SAW-HG-003` | `menorah-goblet` | Menorah Goblet (retired 2026-12-02) | None |
+| `SAW-HG-004` | `lion-of-judah-horn-goblet` | 925 Silver-Plated Horn Goblet - Lion of Judah | None |
+| `SAW-HG-005` | `menorah-horn-goblet` | 925 Silver-Plated Horn Goblet - Menorah | None |
+| `SAW-HG-006` | `jerusalem-horn-goblet` | 925 Silver-Plated Horn Goblet - Jerusalem | None |
+| `SAW-HG-007` | `black-stone-wine-horn` | 925 Silver-Plated Wine Horn - Black Stone | None |
+| `SAW-HG-008` | `blue-stone-wine-horn` | 925 Silver-Plated Wine Horn - Blue Stone | None |
+| `SAW-HG-009` | `grapes-wine-horn` | 925 Silver-Plated Wine Horn - Grapes | None |
+| `SAW-HG-010` | `im-eshkachech-wine-horn` | 925 Silver-Plated Wine Horn - Im Eshkachech Yerushalayim | None |
+| `SAW-HG-011` | `lion-and-jerusalem-wine-horn` | 925 Silver-Plated Wine Horn - Lion and Jerusalem | None |
+| `SAW-HG-012` | `jerusalem-letters-wine-horn` | 925 Silver-Plated Wine Horn - Jerusalem | None |
+| `SAW-HG-013` | `jerusalem-crown-wine-horn` | 925 Silver-Plated Wine Horn - Jerusalem Crown | None |
+| `SAW-HG-014` | `lion-and-star-of-david-wine-horn` | 925 Silver-Plated Wine Horn - Lion and Star of David | None |
+| `SAW-HG-015` | `star-of-david-wine-horn` | 925 Silver-Plated Wine Horn - Star of David | None |
+| `SAW-HG-016` | `menorah-wine-horn` | 925 Silver-Plated Wine Horn - Menorah | None |
+| `SAW-HG-017` | `red-stones-wine-horn` | 925 Silver-Plated Wine Horn - Red Stones | None |
+| `SAW-HG-018` | `personalised-wine-horn` | 925 Silver-Plated Wine Horn - Your Name or Phrase | None |
 
 ### Kiddush Cups (`KC`)
 

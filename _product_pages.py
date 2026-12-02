@@ -11,8 +11,8 @@ showing other makers' photos on our answers, and Bing Images had none of ours.
 These pages are the fix the owner asked for: the shop looks and works exactly
 as before, the product window gets a "View full product page" button, and each
 card's name links to the page. The menorahs came first (25 Oct 2026); every
-other live product followed. Horn goblets have none: they are kept out of
-search on purpose (noindex), see _static_cards.has_page.
+other live product followed, and the horns and horn goblets when that
+collection came back on 2 Dec 2026 (see _static_cards.has_page).
 
 What it writes
 --------------
@@ -115,6 +115,8 @@ ABOUT = {
                            "he": ("על סט ההבדלה", "לכל סטי ההבדלה")},
     "mezuzahs.html": {"en": ("About this mezuzah", "See all mezuzahs"),
                       "he": ("על המזוזה", "לכל המזוזות")},
+    "horn-goblets.html": {"en": ("About this piece", "See all horns & horn goblets"),
+                          "he": ("על הפריט", "לכל הקרניים וגביעי הקרן")},
 }
 
 # Where a category page keeps its catalogue when it is not inline.

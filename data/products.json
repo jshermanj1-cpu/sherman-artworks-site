@@ -479,7 +479,8 @@
       "horn-crown_d5xewt",
       "horn-edge_jo4dqu"
     ],
-    "personalisable": true
+    "personalisable": true,
+    "active": false
   },
   {
     "id": "lion-of-judah-goblet",
@@ -500,7 +501,8 @@
       "goblet-lion-03_pde785",
       "goblets-lion_rwk2wu"
     ],
-    "personalisable": false
+    "personalisable": false,
+    "active": false
   },
   {
     "id": "menorah-goblet",
@@ -520,7 +522,282 @@
       "goblet-menorah-02_cm6vnc",
       "goblets-jerusalem-menorah_xms7et"
     ],
+    "personalisable": false,
+    "active": false
+  },
+  {
+    "id": "lion-of-judah-horn-goblet",
+    "sku": "SAW-HG-004",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Horn Goblet - Lion of Judah",
+    "name_he": "גביע קרן בציפוי כסף 925 אריה יהודה",
+    "description_en": "Wine goblet of natural horn, plated in 925 silver with a gold-tone Lion of Judah. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "גביע יין מקרן טבעית בציפוי כסף 925, עם אריה יהודה בגוון זהב. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "16-20 cm",
+    "price_ils": 618,
+    "photos": [
+      "Lion_horn_cup_rll4uk",
+      "Lion_horn_cup_3_j3dyol"
+    ],
     "personalisable": false
+  },
+  {
+    "id": "menorah-horn-goblet",
+    "sku": "SAW-HG-005",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Horn Goblet - Menorah",
+    "name_he": "גביע קרן בציפוי כסף 925 מנורה",
+    "description_en": "Wine goblet of natural horn, plated in 925 silver with a gold-tone seven-branched menorah. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "גביע יין מקרן טבעית בציפוי כסף 925, עם מנורת שבעת הקנים בגוון זהב. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "16-20 cm",
+    "price_ils": 618,
+    "photos": [
+      "Menorah_cup1_pjzd3s",
+      "Menorah_cup_2_h3txkh"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "jerusalem-horn-goblet",
+    "sku": "SAW-HG-006",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Horn Goblet - Jerusalem",
+    "name_he": "גביע קרן בציפוי כסף 925 ירושלים",
+    "description_en": "Wine goblet of natural horn, plated in 925 silver with JERUSALEM in raised gold-tone letters. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "גביע יין מקרן טבעית בציפוי כסף 925, עם הכיתוב JERUSALEM באותיות בולטות בגוון זהב. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "16-20 cm",
+    "price_ils": 618,
+    "photos": [
+      "Jerusalem_cup_a1qsqk",
+      "Menorah_cup_2_h3txkh"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "black-stone-wine-horn",
+    "sku": "SAW-HG-007",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Wine Horn - Black Stone",
+    "name_he": "קרן יין בציפוי כסף 925 אבן שחורה",
+    "description_en": "Wine horn of natural horn with a silver chain, plated in 925 silver at both ends with gold-tone details and a black stone set in textured silver. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב ואבן שחורה משובצת בכסף מרוקע. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "40-50 cm",
+    "price_ils": 1184,
+    "photos": [
+      "Black_stone_horn_jh7bvc"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "blue-stone-wine-horn",
+    "sku": "SAW-HG-008",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Wine Horn - Blue Stone",
+    "name_he": "קרן יין בציפוי כסף 925 אבן כחולה",
+    "description_en": "Wine horn of natural horn with a silver chain, plated in 925 silver at both ends with gold-tone details and a blue stone set in scale-textured silver. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב ואבן כחולה משובצת בכסף בדוגמת קשקשים. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "40-50 cm",
+    "price_ils": 1184,
+    "photos": [
+      "Blue_stone_horn_uyea48"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "grapes-wine-horn",
+    "sku": "SAW-HG-009",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Wine Horn - Grapes",
+    "name_he": "קרן יין בציפוי כסף 925 אשכול ענבים",
+    "description_en": "Wine horn of natural horn with a silver chain, plated in 925 silver at both ends with gold-tone details and a gold-tone cluster of grapes at the rim. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב ואשכול ענבים בגוון זהב בפתח הקרן. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "40-50 cm",
+    "price_ils": 1184,
+    "photos": [
+      "Grapes_of_blessing_horn_xl3apx"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "im-eshkachech-wine-horn",
+    "sku": "SAW-HG-010",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Wine Horn - Im Eshkachech Yerushalayim",
+    "name_he": "קרן יין בציפוי כסף 925 אם אשכחך ירושלים",
+    "description_en": "Wine horn of natural horn with a silver chain, plated in 925 silver at both ends with gold-tone details and the Hebrew words Im Eshkachech Yerushalayim (If I forget you, Jerusalem) in raised gold-tone letters - the verse a groom says under the chuppah, which makes it a meaningful wedding gift. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב והמילים אם אשכחך ירושלים באותיות בולטות בגוון זהב - הפסוק שהחתן אומר תחת החופה, ולכן מתנה מרגשת לחתונה. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "40-50 cm",
+    "price_ils": 1184,
+    "photos": [
+      "Im_eshkachech_Yerushalayim_horn_cirl4x"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "lion-and-jerusalem-wine-horn",
+    "sku": "SAW-HG-011",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Wine Horn - Lion and Jerusalem",
+    "name_he": "קרן יין בציפוי כסף 925 אריה וירושלים",
+    "description_en": "Wine horn of natural horn with a silver chain, plated in 925 silver at both ends with gold-tone details, with a gold-tone lion's head at the rim and JERUSALEM in raised gold-tone letters along the tip. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם ראש אריה בגוון זהב בפתח הקרן והכיתוב JERUSALEM באותיות בולטות בגוון זהב לאורך הקצה. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "40-50 cm",
+    "price_ils": 1184,
+    "photos": [
+      "Jerusalem_and_lion_horn_cf0ysz"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "jerusalem-letters-wine-horn",
+    "sku": "SAW-HG-012",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Wine Horn - Jerusalem",
+    "name_he": "קרן יין בציפוי כסף 925 ירושלים",
+    "description_en": "Wine horn of natural horn with a silver chain, plated in 925 silver at both ends with gold-tone details, with JERUSALEM in raised gold-tone letters over a Jerusalem-stone texture, and a coiled silver tip. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם הכיתוב JERUSALEM באותיות בולטות בגוון זהב על רקע אבני ירושלים, וקצה בליפוף כסף. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "40-50 cm",
+    "price_ils": 1184,
+    "photos": [
+      "Jerusalem_big_horn_wmtbnt"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "jerusalem-crown-wine-horn",
+    "sku": "SAW-HG-013",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Wine Horn - Jerusalem Crown",
+    "name_he": "קרן יין בציפוי כסף 925 ירושלים וכתר",
+    "description_en": "Wine horn of natural horn with a silver chain, plated in 925 silver at both ends with gold-tone details, with JERUSALEM in raised gold-tone letters over a Jerusalem-stone texture, and a wire-wrapped tip with a gold-tone crown. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם הכיתוב JERUSALEM באותיות בולטות בגוון זהב על רקע אבני ירושלים, וקצה עטוף בחוטי כסף עם כתר בגוון זהב. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "40-50 cm",
+    "price_ils": 1184,
+    "photos": [
+      "Jerusalem_horn_fbfbu3"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "lion-and-star-of-david-wine-horn",
+    "sku": "SAW-HG-014",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Wine Horn - Lion and Star of David",
+    "name_he": "קרן יין בציפוי כסף 925 אריה ומגן דוד",
+    "description_en": "Wine horn of natural horn with a silver chain, plated in 925 silver at both ends with gold-tone details, with a gold-tone lion's head at the rim and a Star of David on the silver tip. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם ראש אריה בגוון זהב בפתח הקרן ומגן דוד על קצה הכסף. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "40-50 cm",
+    "price_ils": 1184,
+    "photos": [
+      "Lion_and_Magen_David_horn_jbrsth"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "star-of-david-wine-horn",
+    "sku": "SAW-HG-015",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Wine Horn - Star of David",
+    "name_he": "קרן יין בציפוי כסף 925 מגן דוד",
+    "description_en": "Wine horn of natural horn with a silver chain, plated in 925 silver at both ends with gold-tone details, with a large Star of David at the rim and a wire-wrapped silver tip. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם מגן דוד גדול בפתח הקרן וקצה עטוף בחוטי כסף. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "40-50 cm",
+    "price_ils": 1184,
+    "photos": [
+      "Magen_David_goblet_zox6yg"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "menorah-wine-horn",
+    "sku": "SAW-HG-016",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Wine Horn - Menorah",
+    "name_he": "קרן יין בציפוי כסף 925 מנורה",
+    "description_en": "Wine horn of natural horn with a silver chain, plated in 925 silver at both ends with gold-tone details, with a seven-branched menorah at the rim and a coiled silver tip. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם מנורת שבעת הקנים בפתח הקרן וקצה בליפוף כסף. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "40-50 cm",
+    "price_ils": 1184,
+    "photos": [
+      "Menorah_goblet_q4cn5b"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "red-stones-wine-horn",
+    "sku": "SAW-HG-017",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Wine Horn - Red Stones",
+    "name_he": "קרן יין בציפוי כסף 925 אבנים אדומות",
+    "description_en": "Wine horn of natural horn with a silver chain, plated in 925 silver at both ends with gold-tone details, with two red stones in gold-tone settings at the rim and a wire-wrapped tip. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם שתי אבנים אדומות במשבצות בגוון זהב בפתח הקרן וקצה עטוף בחוטי כסף. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "40-50 cm",
+    "price_ils": 1184,
+    "photos": [
+      "Red_stones_wine_goblet_ikefpm"
+    ],
+    "personalisable": false
+  },
+  {
+    "id": "personalised-wine-horn",
+    "sku": "SAW-HG-018",
+    "category": "horn-goblets",
+    "pages": [
+      "horn-goblets.html"
+    ],
+    "name_en": "925 Silver-Plated Wine Horn - Your Name or Phrase",
+    "name_he": "קרן יין בציפוי כסף 925 עם שם או משפט לבחירתכם",
+    "description_en": "Wine horn of natural horn with a silver chain, plated in 925 silver at both ends with gold-tone details and a cluster of grapes at the rim, personalized with any name or phrase you choose (up to 30 characters, Hebrew or English) in raised gold-tone letters. Made to order. Lined with FDA-approved epoxy, so it is safe to drink from. Hand wash only - not dishwasher safe.",
+    "description_he": "קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב ואשכול ענבים בפתח הקרן, בהתאמה אישית עם כל שם או משפט שתבחרו (עד 30 תווים, עברית או אנגלית) באותיות בולטות בגוון זהב. מיוצר לפי הזמנה. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.",
+    "measurements": "40-50 cm",
+    "price_ils": 1362,
+    "photos": [
+      "Name_wine_horn_xisybh"
+    ],
+    "personalisable": true,
+    "inscription_max": 30
   },
   {
     "id": "glass-decorative-bowl",

@@ -60,6 +60,7 @@ CATEGORIES = [
     ("havdalah-sets", "cat8_title"),
     ("trays-bowls", "cat4_title"),
     ("mezuzahs", "cat6_title"),
+    ("horn-goblets", "cat2_title"),
 ]
 
 # The sale code the page runs, by name, exactly as js/site.js has it.

@@ -22,7 +22,7 @@ G = "http://base.google.com/ns/1.0"
 
 CATEGORY_CODES = {
     "candlesticks": ("Candlesticks", "CS"),
-    "horn-goblets": ("Horn Goblets", "HG"),
+    "horn-goblets": ("Horns & Horn Goblets", "HG"),
     "kiddush-cups": ("Kiddush Cups", "KC"),
     "trays-bowls": ("Trays & Bowls", "TB"),
     "mezuzahs": ("Mezuzahs", "MZ"),

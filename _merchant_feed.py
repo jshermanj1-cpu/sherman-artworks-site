@@ -100,7 +100,7 @@ MARKETS = [
 
 CATEGORY_META = {
     "candlesticks": ("Candlesticks", "2784"),
-    "horn-goblets": ("Horn Goblets", "97"),
+    "horn-goblets": ("Horns & Horn Goblets", "97"),
     "kiddush-cups": ("Kiddush Cups", "97"),
     "trays-bowls": ("Trays & Bowls", "6457"),
     "mezuzahs": ("Mezuzahs", "97"),
@@ -337,7 +337,15 @@ def feed_highlights(product):
             out.append("Engraved with a symbol of your choice and an optional Hebrew or English inscription")
     elif cat == "mezuzahs":
         out.append("Mezuzah case only: the parchment (klaf) is bought separately")
-    if cat in ("shofars", "mezuzahs", "horn-goblets"):
+    elif cat == "horn-goblets":
+        out.append("Natural horn plated in 925 silver with gold-tone details, %s %s"
+                   % (product["measurements"], "long" if "Wine Horn" in name else "tall"))
+        out.append("Lined with FDA-approved epoxy, so it is safe to drink from")
+        if product.get("inscription_max"):
+            out.append("Personalized with any name or phrase you choose, up to %d characters" % product["inscription_max"])
+    if cat == "horn-goblets":
+        out.append("Hand wash only, not dishwasher safe; wipe the plating with a soft dry cloth")
+    elif cat in ("shofars", "mezuzahs"):
         out.append("Keep dry; wipe the plating with a soft dry cloth and do not use silver polish")
     elif finish:
         out.append("Wash by hand and do not use silver polish on the plating")
@@ -439,7 +447,15 @@ def feed_highlights_he(product):
             out.append("עם סמל לבחירתכם וכיתוב לבחירה בעברית או באנגלית")
     elif cat == "mezuzahs":
         out.append("בית מזוזה בלבד: הקלף נרכש בנפרד")
-    if cat in ("shofars", "mezuzahs", "horn-goblets"):
+    elif cat == "horn-goblets":
+        out.append("קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, %s %s"
+                   % ("באורך" if "Wine Horn" in name else "בגובה", product["measurements"].replace("cm", 'ס"מ')))
+        out.append("מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה")
+        if product.get("inscription_max"):
+            out.append("בהתאמה אישית עם כל שם או משפט שתבחרו, עד %d תווים" % product["inscription_max"])
+    if cat == "horn-goblets":
+        out.append("שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה")
+    elif cat in ("shofars", "mezuzahs"):
         out.append("לשמור ביובש, לנגב את הציפוי במטלית רכה ויבשה ולא להשתמש בחומר לניקוי כסף")
     elif finish:
         out.append("לשטוף ביד בלבד ולא להשתמש בחומר לניקוי כסף על הציפוי")

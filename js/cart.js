@@ -16,6 +16,21 @@ var _PAGE_BY_SLUG = {
   'jerusalem-wine-horn': 'horn-goblets.html',
   'lion-of-judah-goblet': 'horn-goblets.html',
   'menorah-goblet': 'horn-goblets.html',
+  'lion-of-judah-horn-goblet': 'horn-goblets.html',
+  'menorah-horn-goblet': 'horn-goblets.html',
+  'jerusalem-horn-goblet': 'horn-goblets.html',
+  'black-stone-wine-horn': 'horn-goblets.html',
+  'blue-stone-wine-horn': 'horn-goblets.html',
+  'grapes-wine-horn': 'horn-goblets.html',
+  'im-eshkachech-wine-horn': 'horn-goblets.html',
+  'lion-and-jerusalem-wine-horn': 'horn-goblets.html',
+  'jerusalem-letters-wine-horn': 'horn-goblets.html',
+  'jerusalem-crown-wine-horn': 'horn-goblets.html',
+  'lion-and-star-of-david-wine-horn': 'horn-goblets.html',
+  'star-of-david-wine-horn': 'horn-goblets.html',
+  'menorah-wine-horn': 'horn-goblets.html',
+  'red-stones-wine-horn': 'horn-goblets.html',
+  'personalised-wine-horn': 'horn-goblets.html',
   'glass-decorative-bowl': 'trays-bowls.html',
   'oryx-mezuzah': 'mezuzahs.html',
   'black-white-stripes-candlesticks': 'candlesticks.html',
@@ -889,6 +904,20 @@ function cartAddFromModal() {
       meta.symbol = symbol;
       meta.symbol_he = _SYMBOL_HE[symbol] || symbol;
       meta.text = textEl ? textEl.value.trim() : '';
+    } else {
+      // Text-only personalisation (a name or phrase, no symbol picker): required.
+      var textOnlyEl = document.getElementById('modalText');
+      if (textOnlyEl) {
+        var textOnly = textOnlyEl.value.trim();
+        if (!textOnly) {
+          var textHint = document.getElementById('modalCustomHint');
+          if (textHint) textHint.style.display = 'block';
+          textOnlyEl.focus();
+          return;
+        }
+        meta = meta || {};
+        meta.text = textOnly;
+      }
     }
   }
   // The comment box is not personalisation-only - ram's-horn shofars carry one

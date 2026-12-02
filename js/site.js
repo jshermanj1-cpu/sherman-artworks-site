@@ -373,7 +373,7 @@ const T_SITE = {
     shoppingil_pill:     '10% ShoppingIL sale',
 
     cat1_title:          'Candlesticks',
-    cat2_title:          'Horn Goblets',
+    cat2_title:          'Horns & Horn Goblets',
     cat3_title:          'Kiddush Cups',
     cat4_title:          'Trays & Bowls',
     cat5_title:          'Business Gifts',
@@ -421,7 +421,7 @@ const T_SITE = {
     nav_faq:             'FAQ',
     nav_guides:          'Buying Guides',
     footer_link_candles: 'Candlesticks',
-    footer_link_shofars: 'Horn Goblets',
+    footer_link_shofars: 'Horns & Horn Goblets',
     footer_link_bowls:   'Trays & Bowls',
     footer_all_collections: 'All Collections',
     footer_copy:         '© 2026 Sherman Art Works. All rights reserved.',
@@ -502,7 +502,7 @@ const T_SITE = {
     shoppingil_pill:     '10% הנחת ShoppingIL',
 
     cat1_title:          'פמוטים',
-    cat2_title:          'גביעי קרן',
+    cat2_title:          'קרניים וגביעי קרן',
     cat3_title:          'כוסות קידוש',
     cat4_title:          'מגשים וקערות',
     cat5_title:          'מתנות לעסקים',
@@ -548,7 +548,7 @@ const T_SITE = {
     nav_faq:             'שאלות ותשובות',
     nav_guides:          'מדריכי קנייה',
     footer_link_candles: 'פמוטים',
-    footer_link_shofars: 'גביעי קרן',
+    footer_link_shofars: 'קרניים וגביעי קרן',
     footer_link_bowls:   'מגשים וקערות',
     footer_all_collections: 'כל הקולקציות',
     footer_copy:         '© 2026 שרמן ארט וורקס. כל הזכויות שמורות.',
@@ -1646,13 +1646,14 @@ function shuffledProductEntries(products) {
 // data/products.json, fetched the first time the window opens and not before,
 // so pages that never search pay nothing for it. Results link to each
 // product's own page. Products with no page are left out: the ones held back
-// until they have a photo ("active": false) and the hidden horn goblets.
+// until they have a photo, or retired ("active": false).
 var _searchProducts = null;
 var _searchPrice = '';
 
 var SEARCH_CATEGORIES = {
   'hanukkah-menorahs': 'cat9_title', 'kiddush-cups': 'cat3_title', 'candlesticks': 'cat1_title',
-  'shofars': 'cat7_title', 'trays-bowls': 'cat4_title', 'havdalah-sets': 'cat8_title', 'mezuzahs': 'cat6_title'
+  'shofars': 'cat7_title', 'trays-bowls': 'cat4_title', 'havdalah-sets': 'cat8_title', 'mezuzahs': 'cat6_title',
+  'horn-goblets': 'cat2_title'
 };
 
 var SEARCH_TEXT = {

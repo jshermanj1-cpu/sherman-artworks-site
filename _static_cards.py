@@ -66,9 +66,9 @@ PAGES = {
 # their names are linked to the product pages here, nothing else is touched.
 LINK_ONLY = ["havdalah-sets.html"]
 
-# Horn goblets are kept out of search on purpose (noindex), so they have no
-# product page of their own; every other live product does (_product_pages.py).
-NO_PAGE = {"horn-goblets"}
+# Categories whose products get no page of their own (_product_pages.py). Empty
+# since 2026-12-02, when the horn collection came back as Horns & Horn Goblets.
+NO_PAGE = set()
 
 CARD = re.compile(r'<article class="product-card"[^>]*>.*?</article>', re.S)
 # Not [A-Za-z0-9_-]: one Cloudinary id carries Hebrew characters, and excluding
@@ -146,8 +146,13 @@ def refresh(card, p):
 
     def fix_alt(m):
         alt = m.group(2)
-        tail = alt.split(" - ", 1)[1] if " - " in alt else None
         new = html.escape(p["name_en"], quote=True)
+        # Already current. Checked first because a name can itself contain " - "
+        # ("925 Silver-Plated Horn Goblet - Menorah"): splitting that alt at its
+        # first " - " would re-append the design name on every run.
+        if alt == new or alt.startswith(new + " - "):
+            return m.group(0)
+        tail = alt.split(" - ", 1)[1] if " - " in alt else None
         return m.group(1) + (new + " - " + tail if tail else new) + m.group(3)
 
     out = sub(r'(<img[^>]*alt=")([^"]*)(")', fix_alt, out)

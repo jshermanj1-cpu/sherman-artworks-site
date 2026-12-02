@@ -81,6 +81,7 @@ STUDIO_PAGES = [
     "how-to-light-hanukkah-candles.html",
     "hanukkah-gift-guide.html",
     "menorah-vs-hanukkiah.html",
+    "wine-horns-guide.html",
     "guides.html",
     "terms.html",
     "privacy.html",
@@ -186,8 +187,8 @@ META = {
         "פמוטי זכוכית אומנותיים בעבודת יד מישראל במבחר עיצובים צבעוניים, מפוספסים, מנוקדים, שקופים ובסגנון מוראנו. משלוח לכל העולם או איסוף עצמי מקרני שומרון.",
     ),
     "horn-goblets.html": (
-        "גביעי קרן בציפוי כסף 925 בעבודת יד | שרמן ארט וורקס",
-        "גביעי קרן שתייה בציפוי כסף 925 בעבודת יד - עיצובי יודאיקה קלאסיים. מיוצר בישראל, משלוח לכל העולם.",
+        "קרניים וגביעי קרן בעבודת יד | שרמן ארט וורקס",
+        "קרניים וגביעי קרן בעבודת יד מישראל. כל פריט מיוצר ביד ואין שני לו. משלוח לכל העולם.",
     ),
     "kiddush-cups.html": (
         "כוסות קידוש מזכוכית בעבודת יד | שרמן ארט וורקס",
@@ -325,6 +326,10 @@ META = {
         "מתנה לחנוכה: רעיונות מסטודיו בישראל | שרמן ארט וורקס",
         "רעיונות למתנה לחנוכה בעבודת יד מישראל: חנוכיה מזכוכית, פמוטים לשבת, כוס קידוש, סט הבדלה או מגש, ו-20% הנחה על חנוכיות עד 4 בדצמבר.",
     ),
+    "wine-horns-guide.html": (
+        "קרני יין וגביעי קרן: מסורת וסמלים | שרמן ארט וורקס",
+        "מה הן קרני יין וגביעי קרן, איך שלנו עשויים מקרן אמיתית עם ציפוי פנימי בטוח למזון, איך שומרים עליהם ומה המשמעות של כל סמל.",
+    ),
     "menorah-vs-hanukkiah.html": (
         "מנורה או חנוכיה? מה ההבדל | שרמן ארט וורקס",
         "מנורה או חנוכיה? מה ההבדל בין מנורת שבעת הקנים של בית המקדש לחנוכיה בת תשעת הנרות, סיפור חנוכה, למה שמונה לילות ולמה צריך שמש.",
@@ -371,7 +376,7 @@ if _hanukkah_sale_running():
 # sitemap priority per Hebrew page (mirrors the English sitemap).
 SITEMAP_PRIORITY = {
     "index.html": "0.9", "gold-collection.html": "0.8", "custom-orders.html": "0.8", "about.html": "0.7",
-    "contact.html": "0.7", "faq.html": "0.6", "kiddush-cup-guide.html": "0.6", "shabbat-candlesticks-guide.html": "0.6", "havdalah-set-guide.html": "0.6", "guides.html": "0.6", "shofar-guide.html": "0.6", "jewish-wedding-gift-guide.html": "0.6", "bar-bat-mitzvah-gift-guide.html": "0.6", "mezuzah-guide.html": "0.6", "hanukkah-menorah-guide.html": "0.6", "how-to-light-hanukkah-candles.html": "0.6", "hanukkah-gift-guide.html": "0.6", "menorah-vs-hanukkiah.html": "0.6", "terms.html": "0.3", "privacy.html": "0.3",
+    "contact.html": "0.7", "faq.html": "0.6", "kiddush-cup-guide.html": "0.6", "shabbat-candlesticks-guide.html": "0.6", "havdalah-set-guide.html": "0.6", "guides.html": "0.6", "shofar-guide.html": "0.6", "jewish-wedding-gift-guide.html": "0.6", "bar-bat-mitzvah-gift-guide.html": "0.6", "mezuzah-guide.html": "0.6", "hanukkah-menorah-guide.html": "0.6", "how-to-light-hanukkah-candles.html": "0.6", "hanukkah-gift-guide.html": "0.6", "menorah-vs-hanukkiah.html": "0.6", "wine-horns-guide.html": "0.6", "terms.html": "0.3", "privacy.html": "0.3",
     "accessibility.html": "0.3",
 }
 

@@ -809,24 +809,23 @@
     <g:max_transit_time>16</g:max_transit_time>
   </item>
   <item>
-    <g:id>jerusalem-wine-horn</g:id>
-    <g:title>שופר ירושלים | עבודת יד מישראל</g:title>
-    <g:description>שופר מסורתי מצופה כסף 925 ומעוטר בסמלים. בציפוי אפוקסי קריסטל באישור ה-FDA.</g:description>
-    <g:link>https://shermanartworks.com/he/horn-goblets.html#jerusalem-wine-horn</g:link>
-    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/horn-jerusalem_k5fryr.jpg</g:image_link>
-    <g:additional_image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/horn-grapes_al7x2k.jpg</g:additional_image_link>
-    <g:additional_image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/horn-grape-name_kwnrnd.jpg</g:additional_image_link>
-    <g:additional_image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/horn-crown_d5xewt.jpg</g:additional_image_link>
-    <g:additional_image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/horn-edge_jo4dqu.jpg</g:additional_image_link>
+    <g:id>lion-of-judah-horn-goblet</g:id>
+    <g:title>גביע קרן בציפוי כסף 925 אריה יהודה | עבודת יד מישראל</g:title>
+    <g:description>גביע יין מקרן טבעית בציפוי כסף 925, עם אריה יהודה בגוון זהב. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#lion-of-judah-horn-goblet</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Lion_horn_cup_rll4uk.jpg</g:image_link>
+    <g:additional_image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Lion_horn_cup_3_j3dyol.jpg</g:additional_image_link>
     <g:availability>in_stock</g:availability>
-    <g:price>936.00 ILS</g:price>
+    <g:price>618.00 ILS</g:price>
     <g:condition>new</g:condition>
     <g:brand>Sherman Art Works</g:brand>
-    <g:mpn>SAW-HG-001</g:mpn>
+    <g:mpn>SAW-HG-004</g:mpn>
     <g:material>קרן/ציפוי כסף 925</g:material>
     <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
-    <g:product_highlight>לשמור ביובש, לנגב את הציפוי במטלית רכה ויבשה ולא להשתמש בחומר לניקוי כסף</g:product_highlight>
-    <g:product_type>Judaica &gt; Horn Goblets</g:product_type>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, בגובה 16-20 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
     <g:google_product_category>97</g:google_product_category>
     <g:shipping>
       <g:country>IL</g:country>
@@ -838,23 +837,23 @@
     <g:max_transit_time>16</g:max_transit_time>
   </item>
   <item>
-    <g:id>lion-of-judah-goblet</g:id>
-    <g:title>גביע אריה יהודה | עבודת יד מישראל</g:title>
-    <g:description>גביע יין מסורתי העשוי מקרן איל. אריה בעבודת ריקוע כסף על בסיס מעוטר. בציפוי אפוקסי קריסטל באישור ה-FDA.</g:description>
-    <g:link>https://shermanartworks.com/he/horn-goblets.html#lion-of-judah-goblet</g:link>
-    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/goblet-lion_dcyxhp.jpg</g:image_link>
-    <g:additional_image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/goblet-lion-02_zm8s7n.jpg</g:additional_image_link>
-    <g:additional_image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/goblet-lion-03_pde785.jpg</g:additional_image_link>
-    <g:additional_image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/goblets-lion_rwk2wu.jpg</g:additional_image_link>
+    <g:id>menorah-horn-goblet</g:id>
+    <g:title>גביע קרן בציפוי כסף 925 מנורה | עבודת יד מישראל</g:title>
+    <g:description>גביע יין מקרן טבעית בציפוי כסף 925, עם מנורת שבעת הקנים בגוון זהב. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#menorah-horn-goblet</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Menorah_cup1_pjzd3s.jpg</g:image_link>
+    <g:additional_image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Menorah_cup_2_h3txkh.jpg</g:additional_image_link>
     <g:availability>in_stock</g:availability>
-    <g:price>518.00 ILS</g:price>
+    <g:price>618.00 ILS</g:price>
     <g:condition>new</g:condition>
     <g:brand>Sherman Art Works</g:brand>
-    <g:mpn>SAW-HG-002</g:mpn>
+    <g:mpn>SAW-HG-005</g:mpn>
     <g:material>קרן/ציפוי כסף 925</g:material>
     <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
-    <g:product_highlight>לשמור ביובש, לנגב את הציפוי במטלית רכה ויבשה ולא להשתמש בחומר לניקוי כסף</g:product_highlight>
-    <g:product_type>Judaica &gt; Horn Goblets</g:product_type>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, בגובה 16-20 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
     <g:google_product_category>97</g:google_product_category>
     <g:shipping>
       <g:country>IL</g:country>
@@ -866,22 +865,348 @@
     <g:max_transit_time>16</g:max_transit_time>
   </item>
   <item>
-    <g:id>menorah-goblet</g:id>
-    <g:title>גביע מנורה | עבודת יד מישראל</g:title>
-    <g:description>גביע יין מסורתי העשוי מקרן איל, עם מנורה בעלת שבעה קנים סביב הגביע. בציפוי אפוקסי קריסטל באישור ה-FDA.</g:description>
-    <g:link>https://shermanartworks.com/he/horn-goblets.html#menorah-goblet</g:link>
-    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/goblet-menorah_va4q5g.jpg</g:image_link>
-    <g:additional_image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/goblet-menorah-02_cm6vnc.jpg</g:additional_image_link>
-    <g:additional_image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/goblets-jerusalem-menorah_xms7et.jpg</g:additional_image_link>
+    <g:id>jerusalem-horn-goblet</g:id>
+    <g:title>גביע קרן בציפוי כסף 925 ירושלים | עבודת יד מישראל</g:title>
+    <g:description>גביע יין מקרן טבעית בציפוי כסף 925, עם הכיתוב JERUSALEM באותיות בולטות בגוון זהב. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#jerusalem-horn-goblet</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Jerusalem_cup_a1qsqk.jpg</g:image_link>
+    <g:additional_image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Menorah_cup_2_h3txkh.jpg</g:additional_image_link>
     <g:availability>in_stock</g:availability>
-    <g:price>518.00 ILS</g:price>
+    <g:price>618.00 ILS</g:price>
     <g:condition>new</g:condition>
     <g:brand>Sherman Art Works</g:brand>
-    <g:mpn>SAW-HG-003</g:mpn>
+    <g:mpn>SAW-HG-006</g:mpn>
     <g:material>קרן/ציפוי כסף 925</g:material>
     <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
-    <g:product_highlight>לשמור ביובש, לנגב את הציפוי במטלית רכה ויבשה ולא להשתמש בחומר לניקוי כסף</g:product_highlight>
-    <g:product_type>Judaica &gt; Horn Goblets</g:product_type>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, בגובה 16-20 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
+    <g:google_product_category>97</g:google_product_category>
+    <g:shipping>
+      <g:country>IL</g:country>
+      <g:price>35.00 ILS</g:price>
+    </g:shipping>
+    <g:min_handling_time>1</g:min_handling_time>
+    <g:max_handling_time>14</g:max_handling_time>
+    <g:min_transit_time>1</g:min_transit_time>
+    <g:max_transit_time>16</g:max_transit_time>
+  </item>
+  <item>
+    <g:id>black-stone-wine-horn</g:id>
+    <g:title>קרן יין בציפוי כסף 925 אבן שחורה | עבודת יד מישראל</g:title>
+    <g:description>קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב ואבן שחורה משובצת בכסף מרוקע. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#black-stone-wine-horn</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Black_stone_horn_jh7bvc.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>1184.00 ILS</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Sherman Art Works</g:brand>
+    <g:mpn>SAW-HG-007</g:mpn>
+    <g:material>קרן/ציפוי כסף 925</g:material>
+    <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, באורך 40-50 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
+    <g:google_product_category>97</g:google_product_category>
+    <g:shipping>
+      <g:country>IL</g:country>
+      <g:price>35.00 ILS</g:price>
+    </g:shipping>
+    <g:min_handling_time>1</g:min_handling_time>
+    <g:max_handling_time>14</g:max_handling_time>
+    <g:min_transit_time>1</g:min_transit_time>
+    <g:max_transit_time>16</g:max_transit_time>
+  </item>
+  <item>
+    <g:id>blue-stone-wine-horn</g:id>
+    <g:title>קרן יין בציפוי כסף 925 אבן כחולה | עבודת יד מישראל</g:title>
+    <g:description>קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב ואבן כחולה משובצת בכסף בדוגמת קשקשים. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#blue-stone-wine-horn</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Blue_stone_horn_uyea48.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>1184.00 ILS</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Sherman Art Works</g:brand>
+    <g:mpn>SAW-HG-008</g:mpn>
+    <g:material>קרן/ציפוי כסף 925</g:material>
+    <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, באורך 40-50 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
+    <g:google_product_category>97</g:google_product_category>
+    <g:shipping>
+      <g:country>IL</g:country>
+      <g:price>35.00 ILS</g:price>
+    </g:shipping>
+    <g:min_handling_time>1</g:min_handling_time>
+    <g:max_handling_time>14</g:max_handling_time>
+    <g:min_transit_time>1</g:min_transit_time>
+    <g:max_transit_time>16</g:max_transit_time>
+  </item>
+  <item>
+    <g:id>grapes-wine-horn</g:id>
+    <g:title>קרן יין בציפוי כסף 925 אשכול ענבים | עבודת יד מישראל</g:title>
+    <g:description>קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב ואשכול ענבים בגוון זהב בפתח הקרן. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#grapes-wine-horn</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Grapes_of_blessing_horn_xl3apx.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>1184.00 ILS</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Sherman Art Works</g:brand>
+    <g:mpn>SAW-HG-009</g:mpn>
+    <g:material>קרן/ציפוי כסף 925</g:material>
+    <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, באורך 40-50 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
+    <g:google_product_category>97</g:google_product_category>
+    <g:shipping>
+      <g:country>IL</g:country>
+      <g:price>35.00 ILS</g:price>
+    </g:shipping>
+    <g:min_handling_time>1</g:min_handling_time>
+    <g:max_handling_time>14</g:max_handling_time>
+    <g:min_transit_time>1</g:min_transit_time>
+    <g:max_transit_time>16</g:max_transit_time>
+  </item>
+  <item>
+    <g:id>im-eshkachech-wine-horn</g:id>
+    <g:title>קרן יין בציפוי כסף 925 אם אשכחך ירושלים | עבודת יד מישראל</g:title>
+    <g:description>קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב והמילים אם אשכחך ירושלים באותיות בולטות בגוון זהב - הפסוק שהחתן אומר תחת החופה, ולכן מתנה מרגשת לחתונה. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#im-eshkachech-wine-horn</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Im_eshkachech_Yerushalayim_horn_cirl4x.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>1184.00 ILS</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Sherman Art Works</g:brand>
+    <g:mpn>SAW-HG-010</g:mpn>
+    <g:material>קרן/ציפוי כסף 925</g:material>
+    <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, באורך 40-50 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
+    <g:google_product_category>97</g:google_product_category>
+    <g:shipping>
+      <g:country>IL</g:country>
+      <g:price>35.00 ILS</g:price>
+    </g:shipping>
+    <g:min_handling_time>1</g:min_handling_time>
+    <g:max_handling_time>14</g:max_handling_time>
+    <g:min_transit_time>1</g:min_transit_time>
+    <g:max_transit_time>16</g:max_transit_time>
+  </item>
+  <item>
+    <g:id>lion-and-jerusalem-wine-horn</g:id>
+    <g:title>קרן יין בציפוי כסף 925 אריה וירושלים | עבודת יד מישראל</g:title>
+    <g:description>קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם ראש אריה בגוון זהב בפתח הקרן והכיתוב JERUSALEM באותיות בולטות בגוון זהב לאורך הקצה. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#lion-and-jerusalem-wine-horn</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Jerusalem_and_lion_horn_cf0ysz.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>1184.00 ILS</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Sherman Art Works</g:brand>
+    <g:mpn>SAW-HG-011</g:mpn>
+    <g:material>קרן/ציפוי כסף 925</g:material>
+    <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, באורך 40-50 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
+    <g:google_product_category>97</g:google_product_category>
+    <g:shipping>
+      <g:country>IL</g:country>
+      <g:price>35.00 ILS</g:price>
+    </g:shipping>
+    <g:min_handling_time>1</g:min_handling_time>
+    <g:max_handling_time>14</g:max_handling_time>
+    <g:min_transit_time>1</g:min_transit_time>
+    <g:max_transit_time>16</g:max_transit_time>
+  </item>
+  <item>
+    <g:id>jerusalem-letters-wine-horn</g:id>
+    <g:title>קרן יין בציפוי כסף 925 ירושלים | עבודת יד מישראל</g:title>
+    <g:description>קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם הכיתוב JERUSALEM באותיות בולטות בגוון זהב על רקע אבני ירושלים, וקצה בליפוף כסף. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#jerusalem-letters-wine-horn</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Jerusalem_big_horn_wmtbnt.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>1184.00 ILS</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Sherman Art Works</g:brand>
+    <g:mpn>SAW-HG-012</g:mpn>
+    <g:material>קרן/ציפוי כסף 925</g:material>
+    <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, באורך 40-50 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
+    <g:google_product_category>97</g:google_product_category>
+    <g:shipping>
+      <g:country>IL</g:country>
+      <g:price>35.00 ILS</g:price>
+    </g:shipping>
+    <g:min_handling_time>1</g:min_handling_time>
+    <g:max_handling_time>14</g:max_handling_time>
+    <g:min_transit_time>1</g:min_transit_time>
+    <g:max_transit_time>16</g:max_transit_time>
+  </item>
+  <item>
+    <g:id>jerusalem-crown-wine-horn</g:id>
+    <g:title>קרן יין בציפוי כסף 925 ירושלים וכתר | עבודת יד מישראל</g:title>
+    <g:description>קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם הכיתוב JERUSALEM באותיות בולטות בגוון זהב על רקע אבני ירושלים, וקצה עטוף בחוטי כסף עם כתר בגוון זהב. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#jerusalem-crown-wine-horn</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Jerusalem_horn_fbfbu3.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>1184.00 ILS</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Sherman Art Works</g:brand>
+    <g:mpn>SAW-HG-013</g:mpn>
+    <g:material>קרן/ציפוי כסף 925</g:material>
+    <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, באורך 40-50 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
+    <g:google_product_category>97</g:google_product_category>
+    <g:shipping>
+      <g:country>IL</g:country>
+      <g:price>35.00 ILS</g:price>
+    </g:shipping>
+    <g:min_handling_time>1</g:min_handling_time>
+    <g:max_handling_time>14</g:max_handling_time>
+    <g:min_transit_time>1</g:min_transit_time>
+    <g:max_transit_time>16</g:max_transit_time>
+  </item>
+  <item>
+    <g:id>lion-and-star-of-david-wine-horn</g:id>
+    <g:title>קרן יין בציפוי כסף 925 אריה ומגן דוד | עבודת יד מישראל</g:title>
+    <g:description>קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם ראש אריה בגוון זהב בפתח הקרן ומגן דוד על קצה הכסף. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#lion-and-star-of-david-wine-horn</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Lion_and_Magen_David_horn_jbrsth.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>1184.00 ILS</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Sherman Art Works</g:brand>
+    <g:mpn>SAW-HG-014</g:mpn>
+    <g:material>קרן/ציפוי כסף 925</g:material>
+    <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, באורך 40-50 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
+    <g:google_product_category>97</g:google_product_category>
+    <g:shipping>
+      <g:country>IL</g:country>
+      <g:price>35.00 ILS</g:price>
+    </g:shipping>
+    <g:min_handling_time>1</g:min_handling_time>
+    <g:max_handling_time>14</g:max_handling_time>
+    <g:min_transit_time>1</g:min_transit_time>
+    <g:max_transit_time>16</g:max_transit_time>
+  </item>
+  <item>
+    <g:id>star-of-david-wine-horn</g:id>
+    <g:title>קרן יין בציפוי כסף 925 מגן דוד | עבודת יד מישראל</g:title>
+    <g:description>קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם מגן דוד גדול בפתח הקרן וקצה עטוף בחוטי כסף. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#star-of-david-wine-horn</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Magen_David_goblet_zox6yg.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>1184.00 ILS</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Sherman Art Works</g:brand>
+    <g:mpn>SAW-HG-015</g:mpn>
+    <g:material>קרן/ציפוי כסף 925</g:material>
+    <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, באורך 40-50 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
+    <g:google_product_category>97</g:google_product_category>
+    <g:shipping>
+      <g:country>IL</g:country>
+      <g:price>35.00 ILS</g:price>
+    </g:shipping>
+    <g:min_handling_time>1</g:min_handling_time>
+    <g:max_handling_time>14</g:max_handling_time>
+    <g:min_transit_time>1</g:min_transit_time>
+    <g:max_transit_time>16</g:max_transit_time>
+  </item>
+  <item>
+    <g:id>menorah-wine-horn</g:id>
+    <g:title>קרן יין בציפוי כסף 925 מנורה | עבודת יד מישראל</g:title>
+    <g:description>קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם מנורת שבעת הקנים בפתח הקרן וקצה בליפוף כסף. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#menorah-wine-horn</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Menorah_goblet_q4cn5b.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>1184.00 ILS</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Sherman Art Works</g:brand>
+    <g:mpn>SAW-HG-016</g:mpn>
+    <g:material>קרן/ציפוי כסף 925</g:material>
+    <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, באורך 40-50 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
+    <g:google_product_category>97</g:google_product_category>
+    <g:shipping>
+      <g:country>IL</g:country>
+      <g:price>35.00 ILS</g:price>
+    </g:shipping>
+    <g:min_handling_time>1</g:min_handling_time>
+    <g:max_handling_time>14</g:max_handling_time>
+    <g:min_transit_time>1</g:min_transit_time>
+    <g:max_transit_time>16</g:max_transit_time>
+  </item>
+  <item>
+    <g:id>red-stones-wine-horn</g:id>
+    <g:title>קרן יין בציפוי כסף 925 אבנים אדומות | עבודת יד מישראל</g:title>
+    <g:description>קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב, עם שתי אבנים אדומות במשבצות בגוון זהב בפתח הקרן וקצה עטוף בחוטי כסף. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#red-stones-wine-horn</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Red_stones_wine_goblet_ikefpm.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>1184.00 ILS</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Sherman Art Works</g:brand>
+    <g:mpn>SAW-HG-017</g:mpn>
+    <g:material>קרן/ציפוי כסף 925</g:material>
+    <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, באורך 40-50 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
+    <g:google_product_category>97</g:google_product_category>
+    <g:shipping>
+      <g:country>IL</g:country>
+      <g:price>35.00 ILS</g:price>
+    </g:shipping>
+    <g:min_handling_time>1</g:min_handling_time>
+    <g:max_handling_time>14</g:max_handling_time>
+    <g:min_transit_time>1</g:min_transit_time>
+    <g:max_transit_time>16</g:max_transit_time>
+  </item>
+  <item>
+    <g:id>personalised-wine-horn</g:id>
+    <g:title>קרן יין בציפוי כסף 925 עם שם או משפט לבחירתכם | עבודת יד מישראל</g:title>
+    <g:description>קרן יין מקרן טבעית עם שרשרת כסף, בציפוי כסף 925 בשני הקצוות ועם עיטורים בגוון זהב ואשכול ענבים בפתח הקרן, בהתאמה אישית עם כל שם או משפט שתבחרו (עד 30 תווים, עברית או אנגלית) באותיות בולטות בגוון זהב. מיוצר לפי הזמנה. מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה. שטיפה ביד בלבד, לא למדיח.</g:description>
+    <g:link>https://shermanartworks.com/he/horn-goblets.html#personalised-wine-horn</g:link>
+    <g:image_link>https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto:good/Name_wine_horn_xisybh.jpg</g:image_link>
+    <g:availability>in_stock</g:availability>
+    <g:price>1362.00 ILS</g:price>
+    <g:condition>new</g:condition>
+    <g:brand>Sherman Art Works</g:brand>
+    <g:mpn>SAW-HG-018</g:mpn>
+    <g:material>קרן/ציפוי כסף 925</g:material>
+    <g:product_highlight>נעשה בעבודת יד לפי הזמנה בסטודיו המשפחתי שלנו בישראל</g:product_highlight>
+    <g:product_highlight>קרן טבעית בציפוי כסף 925 עם עיטורים בגוון זהב, באורך 40-50 ס"מ</g:product_highlight>
+    <g:product_highlight>מצופה מבפנים באפוקסי מאושר FDA ובטוח לשתייה</g:product_highlight>
+    <g:product_highlight>בהתאמה אישית עם כל שם או משפט שתבחרו, עד 30 תווים</g:product_highlight>
+    <g:product_highlight>שטיפה ביד בלבד, לא למדיח; לנגב את הציפוי במטלית רכה ויבשה</g:product_highlight>
+    <g:product_type>Judaica &gt; Horns &amp; Horn Goblets</g:product_type>
     <g:google_product_category>97</g:google_product_category>
     <g:shipping>
       <g:country>IL</g:country>
