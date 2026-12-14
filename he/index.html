@@ -212,6 +212,11 @@
 .story-title { font-family: var(--ff-disp); font-size: clamp(1.5rem, 2.4vw, 2.2rem); font-weight: 600; color: var(--dark); margin-bottom: 1.5rem; line-height: 1.2; }
 .story-body { font-size: 0.93rem; line-height: 1.95; color: var(--brown); font-weight: 300; }
 .story-sig  { margin-top: 2rem; font-family: var(--ff-ital); font-style: italic; font-size: 1.1rem; color: var(--gold); }
+.story-quote { margin: 0; padding: 2.5rem 2.25rem 2.25rem; background: #fff; border: 1px solid var(--border); border-inline-start: 3px solid var(--gold); border-radius: 4px; }
+.story-quote::before { content: "\201C"; content: "\201C" / ""; display: block; font-family: Georgia, serif; font-size: 4rem; line-height: 0.5; color: var(--gold); margin-bottom: 1rem; }
+.story-quote-text { margin: 0; font-family: var(--ff-disp); font-size: clamp(1.15rem, 1.8vw, 1.45rem); line-height: 1.6; color: var(--dark); text-wrap: balance; }
+.story-quote-by { margin-top: 1.25rem; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-text); }
+[lang="he"] .story-quote-by { letter-spacing: 0; font-size: 0.85rem; }
 .contact-band { border-top: 1px solid var(--border); background: #f5f0e8; }
 .contact-inner { max-width: 1200px; margin: 0 auto; padding: 5rem 2rem; }
 .contact-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 4.5rem; align-items: start; }
@@ -614,6 +619,10 @@
 <div class="story-sig">משפחת שרמן</div>
 <a class="btn-outline" data-t="story_more" href="about.html" style="margin-top: 2rem; font-size: 0.75rem; letter-spacing: 0.12em;">← קראו את הסיפור שלנו</a>
 </div>
+<figure class="story-quote">
+<blockquote class="story-quote-text" data-t="quote1_text">הפמוטים היפים שלכם משמשים בכל שבת, ושלושה דורות של נשים יהודיות מברכות עליהם.</blockquote>
+<figcaption class="story-quote-by" data-t="quote1_by">מתוך הודעת וואטסאפ שקיבלנו (בתרגום מאנגלית)</figcaption>
+</figure>
 </div>
 </section>
 <!-- ══════════════════════════════════════════════
@@ -907,6 +916,8 @@
       story_tag:           'Our Heritage',
       story_title:         'A Family of Artisans',
       story_more:          'Read Our Full Story →',
+      quote1_text:         'Your beautiful candlesticks are used every Shabbat prayed over by 3 generations of Jewish women.',
+      quote1_by:           "From a customer's WhatsApp message",
       story_body:          'It began with a grandfather who saw something in every piece of glass. His hobby became a workshop, and the workshop became a family craft. Today three generations of Shermans carry it on, making glass trays, bowls and candlesticks alongside 925 silver-plated shofars and Kiddush cups. Alongside our own shop, we supply stores across Israel and around the world.',
 
       corporate_tag:       'Corporate & Events',
@@ -1038,6 +1049,8 @@
       story_tag:           'המורשת שלנו',
       story_title:         'משפחת אמנים',
       story_more:          '← קראו את הסיפור שלנו',
+      quote1_text:         'הפמוטים היפים שלכם משמשים בכל שבת, ושלושה דורות של נשים יהודיות מברכות עליהם.',
+      quote1_by:           'מתוך הודעת וואטסאפ שקיבלנו (בתרגום מאנגלית)',
       story_body:          'הכול התחיל בסבא שראה משהו בכל חתיכת זכוכית. התחביב שלו הפך לסדנה, והסדנה הפכה למלאכה משפחתית. היום שלושה דורות של משפחת שרמן ממשיכים אותה, ויוצרים מגשים, קערות ופמוטים מזכוכית לצד שופרות וכוסות קידוש בציפוי כסף 925. לצד החנות שלנו, אנחנו מספקים את היצירות לחנויות ברחבי הארץ והעולם.',
 
       corporate_tag:       'עסקי ואירועים',
