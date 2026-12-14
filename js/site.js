@@ -64,6 +64,21 @@ function shoppingilSaleActive(now) {
   var at = now === undefined ? Date.now() : now;
   return at >= SHOPPINGIL_SALE_START && at < SHOPPINGIL_SALE_END;
 }
+
+// Passover 2027 (evening of April 21) order-by notice. From February 1 the
+// announcement bar, which every page and the checkout carry, gives the last day
+// to order a made-to-order piece in time: both deadlines first, then Israel's
+// only, and from March 26 the bar's usual text comes back. The last days allow
+// 14 business days of making plus shipping; change them here. Israel time
+// (summer time starts March 26, after both cutoffs).
+const PASSOVER_NOTICE_START = Date.parse('2027-02-01T00:00:00+02:00');
+const PASSOVER_LAST_DAY_ABROAD_END = Date.parse('2027-03-16T00:00:00+02:00'); // order by March 15
+const PASSOVER_LAST_DAY_ISRAEL_END = Date.parse('2027-03-26T00:00:00+02:00'); // order by March 25
+function passoverNoticeKey(now) {
+  var at = now === undefined ? Date.now() : now;
+  if (at < PASSOVER_NOTICE_START || at >= PASSOVER_LAST_DAY_ISRAEL_END) return null;
+  return at < PASSOVER_LAST_DAY_ABROAD_END ? 'passover_bar_all' : 'passover_bar_israel';
+}
 // While the sale runs, structured data states the price the page shows and the
 // merchant feed declares, so Google's price check agrees with both. The markup
 // itself keeps catalogue prices: this runs only in the browser, only inside the
@@ -370,6 +385,8 @@ const T_SITE = {
     launch_banner_text:  '20% off everything, site-wide',
     launch_pill:         '20% launch discount',
     shoppingil_bar:      '10% off the whole shop through Wednesday, November 11 ✦ menorahs 20% off',
+    passover_bar_all:    '✦  Passover gifts: order by March 15 for delivery abroad, March 25 in Israel  ✦',
+    passover_bar_israel: '✦  Passover gifts in Israel: order by March 25  ✦',
     shoppingil_pill:     '10% ShoppingIL sale',
 
     cat1_title:          'Candlesticks',
@@ -499,6 +516,8 @@ const T_SITE = {
     launch_banner_text:  '20% הנחה על כל האתר',
     launch_pill:         'הנחת השקה 20%',
     shoppingil_bar:      '10% הנחה על כל האתר עד יום רביעי, 11 בנובמבר ✦ החנוכיות ב־20% הנחה',
+    passover_bar_all:    '✦  מתנות לפסח: הזמינו עד 15 במרץ למשלוח לחו״ל, ועד 25 במרץ למשלוח בישראל  ✦',
+    passover_bar_israel: '✦  מתנות לפסח: הזמינו עד 25 במרץ למשלוח בישראל  ✦',
     shoppingil_pill:     '10% הנחת ShoppingIL',
 
     cat1_title:          'פמוטים',
@@ -1548,6 +1567,18 @@ function refreshShoppingilBar() {
   });
 }
 
+// Inside the Passover window the bar carries the order-by notice (see
+// passoverNoticeKey). Only its data-t key changes, so setLang translates it
+// like any other text; a running ShoppingIL sale keeps the bar.
+function refreshPassoverBar() {
+  var want = passoverNoticeKey() || 'shipping_banner';
+  document.querySelectorAll('.shipping-banner').forEach(function(bar) {
+    if (bar.classList.contains('shoppingil-bar') || bar.getAttribute('data-t') === want) return;
+    bar.setAttribute('data-t', want);
+    bar.textContent = (T_SITE[currentLang] || T_SITE.en)[want];
+  });
+}
+
 document.addEventListener('DOMContentLoaded', function() {
   // Retired: currency preference is now stamped with its language instead.
   try { localStorage.removeItem('sa_cur_explicit'); } catch (e) {}
@@ -1564,7 +1595,8 @@ document.addEventListener('DOMContentLoaded', function() {
   refreshHanukkahSale();
   refreshShoppingilBar();
   refreshShoppingilOffers();
-  function saleState() { return hanukkahSaleActive() + '|' + shoppingilSaleActive(); }
+  refreshPassoverBar();
+  function saleState() { return hanukkahSaleActive() + '|' + shoppingilSaleActive() + '|' + passoverNoticeKey(); }
   var wasSaleState = saleState();
   setInterval(function() {
     var state = saleState();
@@ -1573,6 +1605,7 @@ document.addEventListener('DOMContentLoaded', function() {
     refreshHanukkahSale();
     refreshShoppingilBar();
     refreshShoppingilOffers();
+    refreshPassoverBar();
     // Re-render open product, cart and checkout views at the expiry boundary.
     setLang(currentLang);
     document.dispatchEvent(new CustomEvent('sa:cart-change'));
