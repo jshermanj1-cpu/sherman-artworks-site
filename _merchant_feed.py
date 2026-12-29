@@ -116,6 +116,17 @@ TONE = {"silver-tone": "Silver-Tone", "gold-tone": "Gold-Tone"}
 SHAPE = {"half-moon": "Half-Moon", "rectangular": "Rectangular", "trapezoid": "Trapezoid"}
 
 
+def is_thin(product):
+    """The thin glass candlesticks: single glass panels in three heights."""
+    return (product.get("family_id") or "").endswith("-thin-glass-candlesticks")
+
+
+def heights(product, unit):
+    """"S (17 cm), M (19 cm) and L (22 cm)", from the product's own sizes."""
+    parts = ["%s (%s %s)" % (s["label"], s["range_cm"], unit) for s in product["sizes"]]
+    return ", ".join(parts[:-1]), parts[-1]
+
+
 def tag(name, value, indent=4):
     return " " * indent + f"<g:{name}>{escape(str(value))}</g:{name}>"
 
@@ -151,9 +162,9 @@ def feed_title(product, size_text=None):
                else "Gold-Plated" if "Gold-Plated" in name else None)
     rest = _strip(name, "925 Silver-Plated", "Gold-Plated")
     if cat == "candlesticks" and product.get("finish") in TONE:
-        # Double-sided glass on silver-tone or gold-tone sockets and base: a
-        # finish, not plating, labelled the same way as the menorahs.
-        kind = "Double-Sided Glass Shabbat Candlesticks, Pair"
+        # Glass on silver-tone or gold-tone sockets and base: a finish, not
+        # plating, labelled the same way as the menorahs.
+        kind = "%s Glass Shabbat Candlesticks, Pair" % ("Thin" if is_thin(product) else "Double-Sided")
         desc = product["color_en"]
         plating = TONE[product["finish"]] + " Sockets & Base"
     elif cat == "candlesticks":
@@ -260,7 +271,7 @@ def feed_product_type(product):
     elif cat == "hanukkah-menorahs":
         line = SHAPE[product["shape"]] + " > " + TONE[product["finish"]]
     elif cat == "candlesticks" and product.get("finish") in TONE:
-        line = "Double-Sided > " + TONE[product["finish"]]
+        line = ("Thin Glass > " if is_thin(product) else "Double-Sided > ") + TONE[product["finish"]]
     else:
         line = _finish(product) or "Artisanal"
     return " > ".join(x for x in ("Judaica", top, line) if x)
@@ -301,7 +312,10 @@ def feed_highlights(product):
     if cat == "candlesticks":
         out.append("Sold as a pair")
         if product.get("finish") in TONE:
-            out.append("Double-sided handmade glass, %s" % product["measurements"])
+            if is_thin(product):
+                out.append("Available in three heights: %s and %s" % heights(product, "cm"))
+            else:
+                out.append("Double-sided handmade glass, %s" % product["measurements"])
             out.append("%s sockets and base" % TONE[product["finish"]].capitalize())
         elif finish:
             out.append("Glass finished with %s" % ("925 silver plating" if finish.startswith("925") else "gold plating"))
@@ -411,7 +425,10 @@ def feed_highlights_he(product):
     if cat == "candlesticks":
         out.append("נמכרים כזוג")
         if product.get("finish") in TONE_HE:
-            out.append("זכוכית דו־צדדית בעבודת יד, %s" % he_units(product["measurements"]))
+            if is_thin(product):
+                out.append("בשלושה גבהים: %s ו-%s" % heights(product, "ס״מ"))
+            else:
+                out.append("זכוכית דו־צדדית בעבודת יד, %s" % he_units(product["measurements"]))
             out.append("קנים ובסיס %s" % TONE_HE[product["finish"]])
         elif finish:
             out.append("זכוכית ב%s" % plating)
@@ -640,7 +657,8 @@ def write_feed(products, market):
 
     count = 0
     for product in products:
-        if product.get("active") is False:
+        # photos_show: its photos are of the other tone (_static_cards.own_card).
+        if product.get("active") is False or product.get("photos_show"):
             continue
         sizes = product.get("sizes") or []
         for size in sizes or [None]:

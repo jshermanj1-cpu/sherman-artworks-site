@@ -246,10 +246,28 @@ function _cartKey(item) {
   return item.key || item.slug;
 }
 
+// These four candlesticks were sold in one size until they joined the thin glass
+// collection. That size, at the same price, is now L. A line saved before then
+// names no size, and the payments Worker refuses a sized product without one.
+var _WAS_ONE_SIZE = ['black-white-stripes-candlesticks', 'gold-red-stripes-candlesticks',
+  'green-dots-candlesticks', 'black-white-dots-candlesticks'];
+
+function _nameOldSize(items) {
+  var changed = false;
+  items.forEach(function(item) {
+    if (!item || _WAS_ONE_SIZE.indexOf(item.slug) < 0 || (item.meta && item.meta.size)) return;
+    item.meta = Object.assign({}, item.meta, { size: _sizeText({ label: 'L', range_cm: '22', range_in: '8.7' }) });
+    if (item.sku && !/-L$/.test(item.sku)) item.sku += '-L';
+    changed = true;
+  });
+  return changed;
+}
+
 function getCart() {
   try {
     var items = JSON.parse(localStorage.getItem(CART_KEY)) || [];
     var updated = false;
+    if (Array.isArray(items) && _nameOldSize(items)) localStorage.setItem(CART_KEY, JSON.stringify(items));
     // Reprice saved catalogue lines on every read, including carts saved before
     // the sale and carts reopened after expiry. Never discount private quotes.
     if (Array.isArray(items)) items.forEach(function(item) {

@@ -1121,77 +1121,970 @@
   {
     "id": "black-white-stripes-candlesticks",
     "sku": "SAW-CS-011",
+    "family_id": "silver-tone-thin-glass-candlesticks",
     "category": "candlesticks",
+    "finish": "silver-tone",
     "pages": [
       "candlesticks.html"
     ],
-    "name_en": "Black and White Stripes Candlesticks",
-    "name_he": "זוג פמוטים מזכוכית בפסים שחור־לבן",
-    "description_en": "Handmade glass candlesticks with bold black and white stripe pattern - traditional family method candle holders.",
-    "description_he": "פמוטי זכוכית בעבודת יד עם דוגמת פסים שחור-לבן - בשיטה המסורתית המשפחתית.",
+    "name_en": "Silver-Tone Black and White Stripes Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בפסים שחור־לבן עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks with a black and white stripe pattern, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בפסים שחור־לבן, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Black and White Stripes",
+    "color_he": "פסים שחור־לבן",
     "measurements": "",
-    "price_ils": 504,
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-011-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-011-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-011-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
     "photos": [
       "Black_and_white_stripes_white_background_m4vknl",
       "Black_and_white_stripes_window_background_wft2im"
     ],
-    "personalisable": false
-  },
-  {
-    "id": "gold-red-stripes-candlesticks",
-    "sku": "SAW-CS-012",
-    "category": "candlesticks",
-    "pages": [
-      "candlesticks.html"
-    ],
-    "name_en": "Gold and Red Stripes Candlesticks",
-    "name_he": "זוג פמוטים מזכוכית בפסים זהב־אדום",
-    "description_en": "Handmade glass candlesticks with rich gold and red stripe pattern - traditional family method candle holders.",
-    "description_he": "פמוטי זכוכית בעבודת יד עם דוגמת פסים זהב-אדום - בשיטה המסורתית המשפחתית.",
-    "measurements": "",
-    "price_ils": 504,
-    "photos": [
-      "Gold_and_red_stripes_white_background_zts3yi",
-      "Gold_and_red_stripes_window_background_cvzrhz"
-    ],
-    "personalisable": false
-  },
-  {
-    "id": "green-dots-candlesticks",
-    "sku": "SAW-CS-013",
-    "category": "candlesticks",
-    "pages": [
-      "candlesticks.html"
-    ],
-    "name_en": "Green Dots Candlesticks",
-    "name_he": "זוג פמוטים מזכוכית בנקודות ירוקות",
-    "description_en": "Handmade glass candlesticks with playful green dot pattern - traditional family method candle holders.",
-    "description_he": "פמוטי זכוכית בעבודת יד עם דוגמת נקודות ירוקות - בשיטה המסורתית המשפחתית.",
-    "measurements": "",
-    "price_ils": 504,
-    "photos": [
-      "Green_dots_white_background_vtwzqs",
-      "Green_dots_window_background_a1xifs"
-    ],
+    "require_size_selection": true,
     "personalisable": false
   },
   {
     "id": "black-white-dots-candlesticks",
     "sku": "SAW-CS-014",
+    "family_id": "silver-tone-thin-glass-candlesticks",
     "category": "candlesticks",
+    "finish": "silver-tone",
     "pages": [
       "candlesticks.html"
     ],
-    "name_en": "Black and White Dots Candlesticks",
-    "name_he": "זוג פמוטים מזכוכית בנקודות שחור־לבן",
-    "description_en": "Handmade glass candlesticks with classic black and white dot pattern - traditional family method candle holders.",
-    "description_he": "פמוטי זכוכית בעבודת יד עם דוגמת נקודות שחור-לבן - בשיטה המסורתית המשפחתית.",
+    "name_en": "Silver-Tone Black and White Dots Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בנקודות שחור־לבן עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks with a black and white dot pattern, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בנקודות שחור־לבן, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Black and White Dots",
+    "color_he": "נקודות שחור־לבן",
     "measurements": "",
-    "price_ils": 504,
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-014-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-014-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-014-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
     "photos": [
       "Black_and_white_dots_white_background_dp2ql0",
       "Black_and_white_dots_window_background_c2ylte"
     ],
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-gold-red-stripes-silver-candlesticks",
+    "sku": "SAW-CS-036",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "silver-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Silver-Tone Gold and Red Stripes Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בפסים זהב־אדום עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks with a gold and red stripe pattern, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the gold-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בפסים זהב־אדום, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון זהב.",
+    "color_en": "Gold and Red Stripes",
+    "color_he": "פסים זהב־אדום",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-036-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-036-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-036-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Gold_and_red_stripes_white_background_zts3yi",
+      "Gold_and_red_stripes_window_background_cvzrhz"
+    ],
+    "photos_show": "gold-tone",
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-gold-red-silver-candlesticks",
+    "sku": "SAW-CS-044",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "silver-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Silver-Tone Gold and Red Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע זהב־אדום עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks in gold and red, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the gold-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע זהב־אדום, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון זהב.",
+    "color_en": "Gold and Red",
+    "color_he": "זהב־אדום",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-044-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-044-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-044-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Gold-red-front_jd7agr",
+      "Gold-red-back_uk03tz",
+      "Gold-red-side_badw6q",
+      "Gold-red-lifestyle_h7xown"
+    ],
+    "photos_show": "gold-tone",
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-amber-silver-candlesticks",
+    "sku": "SAW-CS-040",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "silver-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Silver-Tone Amber Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע ענבר עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks in amber, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the gold-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע ענבר, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון זהב.",
+    "color_en": "Amber",
+    "color_he": "ענבר",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-040-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-040-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-040-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Front_higdkc",
+      "Back_hnm0go",
+      "Side_iodr9l",
+      "Lifestyle_so5eyh"
+    ],
+    "photos_show": "gold-tone",
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-brown-silver-candlesticks",
+    "sku": "SAW-CS-042",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "silver-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Silver-Tone Brown Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע חום עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks in brown, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the gold-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע חום, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון זהב.",
+    "color_en": "Brown",
+    "color_he": "חום",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-042-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-042-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-042-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Front_q9dpf4",
+      "Side_iync2j",
+      "Lifestyle_bky59d"
+    ],
+    "photos_show": "gold-tone",
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-green-dots-silver-candlesticks",
+    "sku": "SAW-CS-037",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "silver-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Silver-Tone Green Dots Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בנקודות ירוקות עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks with a green dot pattern, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the gold-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בנקודות ירוקות, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון זהב.",
+    "color_en": "Green Dots",
+    "color_he": "נקודות ירוקות",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-037-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-037-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-037-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Green_dots_white_background_vtwzqs",
+      "Green_dots_window_background_a1xifs"
+    ],
+    "photos_show": "gold-tone",
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-light-green-silver-candlesticks",
+    "sku": "SAW-CS-045",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "silver-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Silver-Tone Light Green Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע ירוק בהיר עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks in light green, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע ירוק בהיר, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Light Green",
+    "color_he": "ירוק בהיר",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-045-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-045-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-045-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Front_pqoqxb",
+      "Back_n3hypm",
+      "Side_oi7yqv",
+      "Lifestyle_orecby"
+    ],
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-turquoise-green-silver-candlesticks",
+    "sku": "SAW-CS-050",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "silver-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Silver-Tone Turquoise Green Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע טורקיז־ירוק עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks in turquoise green, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the gold-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע טורקיז־ירוק, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון זהב.",
+    "color_en": "Turquoise Green",
+    "color_he": "טורקיז־ירוק",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-050-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-050-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-050-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Front_qg0c1i",
+      "Side_yq24o9",
+      "Lifestyle_uzyelx"
+    ],
+    "photos_show": "gold-tone",
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-turquoise-silver-candlesticks",
+    "sku": "SAW-CS-047",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "silver-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Silver-Tone Turquoise Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע טורקיז עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks in turquoise, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע טורקיז, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Turquoise",
+    "color_he": "טורקיז",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-047-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-047-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-047-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Front_jtd8ge",
+      "Back_iqvkql",
+      "Side_hhjc1i",
+      "Lifestyle_k5uow4"
+    ],
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-black-white-stripes-gold-candlesticks",
+    "sku": "SAW-CS-035",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "gold-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Gold-Tone Black and White Stripes Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בפסים שחור־לבן עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks with a black and white stripe pattern, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the silver-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בפסים שחור־לבן, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון כסף.",
+    "color_en": "Black and White Stripes",
+    "color_he": "פסים שחור־לבן",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-035-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-035-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-035-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Black_and_white_stripes_white_background_m4vknl",
+      "Black_and_white_stripes_window_background_wft2im"
+    ],
+    "photos_show": "silver-tone",
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-black-white-dots-gold-candlesticks",
+    "sku": "SAW-CS-038",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "gold-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Gold-Tone Black and White Dots Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בנקודות שחור־לבן עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks with a black and white dot pattern, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the silver-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בנקודות שחור־לבן, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון כסף.",
+    "color_en": "Black and White Dots",
+    "color_he": "נקודות שחור־לבן",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-038-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-038-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-038-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Black_and_white_dots_white_background_dp2ql0",
+      "Black_and_white_dots_window_background_c2ylte"
+    ],
+    "photos_show": "silver-tone",
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "gold-red-stripes-candlesticks",
+    "sku": "SAW-CS-012",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "gold-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Gold-Tone Gold and Red Stripes Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בפסים זהב־אדום עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks with a gold and red stripe pattern, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בפסים זהב־אדום, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Gold and Red Stripes",
+    "color_he": "פסים זהב־אדום",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-012-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-012-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-012-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Gold_and_red_stripes_white_background_zts3yi",
+      "Gold_and_red_stripes_window_background_cvzrhz"
+    ],
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-gold-red-gold-candlesticks",
+    "sku": "SAW-CS-043",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "gold-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Gold-Tone Gold and Red Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע זהב־אדום עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks in gold and red, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע זהב־אדום, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Gold and Red",
+    "color_he": "זהב־אדום",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-043-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-043-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-043-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Gold-red-front_jd7agr",
+      "Gold-red-back_uk03tz",
+      "Gold-red-side_badw6q",
+      "Gold-red-lifestyle_h7xown"
+    ],
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-amber-gold-candlesticks",
+    "sku": "SAW-CS-039",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "gold-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Gold-Tone Amber Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע ענבר עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks in amber, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע ענבר, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Amber",
+    "color_he": "ענבר",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-039-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-039-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-039-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Front_higdkc",
+      "Back_hnm0go",
+      "Side_iodr9l",
+      "Lifestyle_so5eyh"
+    ],
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-brown-gold-candlesticks",
+    "sku": "SAW-CS-041",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "gold-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Gold-Tone Brown Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע חום עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks in brown, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע חום, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Brown",
+    "color_he": "חום",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-041-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-041-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-041-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Front_q9dpf4",
+      "Side_iync2j",
+      "Lifestyle_bky59d"
+    ],
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "green-dots-candlesticks",
+    "sku": "SAW-CS-013",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "gold-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Gold-Tone Green Dots Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בנקודות ירוקות עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks with a green dot pattern, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בנקודות ירוקות, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Green Dots",
+    "color_he": "נקודות ירוקות",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-013-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-013-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-013-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Green_dots_white_background_vtwzqs",
+      "Green_dots_window_background_a1xifs"
+    ],
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-light-green-gold-candlesticks",
+    "sku": "SAW-CS-046",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "gold-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Gold-Tone Light Green Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע ירוק בהיר עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks in light green, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע ירוק בהיר, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Light Green",
+    "color_he": "ירוק בהיר",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-046-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-046-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-046-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Front_sl2qsy",
+      "Back_nerfvd",
+      "Side_gisbk7",
+      "Lifestyle_by75fu"
+    ],
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-turquoise-green-gold-candlesticks",
+    "sku": "SAW-CS-049",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "gold-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Gold-Tone Turquoise Green Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע טורקיז־ירוק עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks in turquoise green, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע טורקיז־ירוק, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Turquoise Green",
+    "color_he": "טורקיז־ירוק",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-049-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-049-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-049-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Front_qg0c1i",
+      "Side_yq24o9",
+      "Lifestyle_uzyelx"
+    ],
+    "require_size_selection": true,
+    "personalisable": false
+  },
+  {
+    "id": "thin-turquoise-gold-candlesticks",
+    "sku": "SAW-CS-048",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "category": "candlesticks",
+    "finish": "gold-tone",
+    "pages": [
+      "candlesticks.html"
+    ],
+    "name_en": "Gold-Tone Turquoise Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע טורקיז עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks in turquoise, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the silver-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע טורקיז, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון כסף.",
+    "color_en": "Turquoise",
+    "color_he": "טורקיז",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": [
+      {
+        "label": "S",
+        "sku": "SAW-CS-048-S",
+        "range_cm": "17",
+        "range_in": "6.7",
+        "price_ils": 397
+      },
+      {
+        "label": "M",
+        "sku": "SAW-CS-048-M",
+        "range_cm": "19",
+        "range_in": "7.5",
+        "price_ils": 441
+      },
+      {
+        "label": "L",
+        "sku": "SAW-CS-048-L",
+        "range_cm": "22",
+        "range_in": "8.7",
+        "price_ils": 504
+      }
+    ],
+    "photos": [
+      "Front_jtd8ge",
+      "Back_iqvkql",
+      "Side_hhjc1i",
+      "Lifestyle_k5uow4"
+    ],
+    "photos_show": "silver-tone",
+    "require_size_selection": true,
     "personalisable": false
   },
   {

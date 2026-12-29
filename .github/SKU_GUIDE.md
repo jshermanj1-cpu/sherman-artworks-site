@@ -26,7 +26,7 @@ similar suffix to a product with one sellable configuration.
 
 | Category | Code | Next unassigned number |
 |---|---:|---:|
-| Candlesticks | `CS` | `035` |
+| Candlesticks | `CS` | `051` |
 | Horns & Horn Goblets | `HG` | `019` |
 | Kiddush Cups | `KC` | `039` |
 | Trays & Bowls | `TB` | `016` |
@@ -137,10 +137,10 @@ configurations. They are permanent once migrated into the product data.
 | `SAW-CS-008` | `black-silver-plated-glass-candlesticks` | Black 925 Silver-Plated Glass Candlesticks | `-S`, `-M`, `-L` |
 | `SAW-CS-009` | `blue-green-silver-plated-glass-candlesticks` | Blue-Green 925 Silver-Plated Glass Candlesticks | `-S`, `-M`, `-L` |
 | `SAW-CS-010` | `earth-silver-plated-glass-candlesticks` | Earth 925 Silver-Plated Glass Candlesticks | `-S`, `-M`, `-L` |
-| `SAW-CS-011` | `black-white-stripes-candlesticks` | Black and White Stripes Candlesticks | None |
-| `SAW-CS-012` | `gold-red-stripes-candlesticks` | Gold and Red Stripes Candlesticks | None |
-| `SAW-CS-013` | `green-dots-candlesticks` | Green Dots Candlesticks | None |
-| `SAW-CS-014` | `black-white-dots-candlesticks` | Black and White Dots Candlesticks | None |
+| `SAW-CS-011` | `black-white-stripes-candlesticks` | Silver-Tone Black and White Stripes Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-012` | `gold-red-stripes-candlesticks` | Gold-Tone Gold and Red Stripes Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-013` | `green-dots-candlesticks` | Gold-Tone Green Dots Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-014` | `black-white-dots-candlesticks` | Silver-Tone Black and White Dots Thin Glass Candlesticks | `-S`, `-M`, `-L` |
 | `SAW-CS-015` | `white-glass-candlesticks` | White Glass Candlesticks | None |
 | `SAW-CS-016` | `clear-round-glass-candlesticks` | Clear Round Glass Candlesticks | None |
 | `SAW-CS-017` | `clear-rectangular-glass-candlesticks` | Clear Rectangular Glass Candlesticks | None |
@@ -161,6 +161,22 @@ configurations. They are permanent once migrated into the product data.
 | `SAW-CS-032` | `double-sided-pearl-white-gold-candlesticks` | Gold-Tone Pearl White Double-Sided Glass Candlesticks | None |
 | `SAW-CS-033` | `double-sided-dark-turquoise-gold-candlesticks` | Gold-Tone Dark Turquoise Double-Sided Glass Candlesticks | None |
 | `SAW-CS-034` | `double-sided-blue-gold-candlesticks` | Gold-Tone Blue Double-Sided Glass Candlesticks | None |
+| `SAW-CS-035` | `thin-black-white-stripes-gold-candlesticks` | Gold-Tone Black and White Stripes Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-036` | `thin-gold-red-stripes-silver-candlesticks` | Silver-Tone Gold and Red Stripes Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-037` | `thin-green-dots-silver-candlesticks` | Silver-Tone Green Dots Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-038` | `thin-black-white-dots-gold-candlesticks` | Gold-Tone Black and White Dots Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-039` | `thin-amber-gold-candlesticks` | Gold-Tone Amber Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-040` | `thin-amber-silver-candlesticks` | Silver-Tone Amber Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-041` | `thin-brown-gold-candlesticks` | Gold-Tone Brown Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-042` | `thin-brown-silver-candlesticks` | Silver-Tone Brown Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-043` | `thin-gold-red-gold-candlesticks` | Gold-Tone Gold and Red Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-044` | `thin-gold-red-silver-candlesticks` | Silver-Tone Gold and Red Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-045` | `thin-light-green-silver-candlesticks` | Silver-Tone Light Green Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-046` | `thin-light-green-gold-candlesticks` | Gold-Tone Light Green Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-047` | `thin-turquoise-silver-candlesticks` | Silver-Tone Turquoise Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-048` | `thin-turquoise-gold-candlesticks` | Gold-Tone Turquoise Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-049` | `thin-turquoise-green-gold-candlesticks` | Gold-Tone Turquoise Green Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-050` | `thin-turquoise-green-silver-candlesticks` | Silver-Tone Turquoise Green Thin Glass Candlesticks | `-S`, `-M`, `-L` |
 
 ### Horns & Horn Goblets (`HG`)
 

@@ -127,7 +127,8 @@ def catalog(validation, assignments, next_numbers):
             base_skus.append(sku)
             highest_by_code[code] = max(highest_by_code[code], int(sku.rsplit("-", 1)[-1]))
 
-        active = product.get("active") is not False
+        # A product shown with its twin's photos ("photos_show") stays out of the feed.
+        active = product.get("active") is not False and not product.get("photos_show")
         sizes = product.get("sizes") or []
         if sizes:
             labels = [str(size.get("label", "")).upper() for size in sizes]

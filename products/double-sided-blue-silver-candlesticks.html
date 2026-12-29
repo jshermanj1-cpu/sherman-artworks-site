@@ -196,7 +196,7 @@
 </fieldset>
 <fieldset class="variant-picker" id="modalColorRow">
 <legend class="variant-picker-legend" data-t="choose_color">Choose color</legend>
-<div class="variant-color-options" id="modalColorOptions"><a class="variant-color-option" href="/products/double-sided-white-blue-glass-candlesticks.html"><img alt="Silver-Tone White and Blue Double-Sided Glass Candlesticks" loading="lazy" src="https://res.cloudinary.com/doesupaf9/image/upload/w_120,h_120,c_fill,g_auto,q_auto,f_auto/Double_sided_white_and_blue_1_gg0bsl.jpg"/><span aria-hidden="true">White and Blue</span></a><a class="variant-color-option" href="/products/double-sided-terracotta-silver-candlesticks.html"><img alt="Silver-Tone Terracotta Double-Sided Glass Candlesticks" loading="lazy" src="https://res.cloudinary.com/doesupaf9/image/upload/w_120,h_120,c_fill,g_auto,q_auto,f_auto/Terracotta_double_sided_1_g38r8t.jpg"/><span aria-hidden="true">Terracotta</span></a><a class="variant-color-option" href="/products/double-sided-pearl-white-silver-candlesticks.html"><img alt="Silver-Tone Pearl White Double-Sided Glass Candlesticks" loading="lazy" src="https://res.cloudinary.com/doesupaf9/image/upload/w_120,h_120,c_fill,g_auto,q_auto,f_auto/pearl_white_double_sided_1_zhlpy8.jpg"/><span aria-hidden="true">Pearl White</span></a><a class="variant-color-option" href="/products/double-sided-dark-turquoise-silver-candlesticks.html"><img alt="Silver-Tone Dark Turquoise Double-Sided Glass Candlesticks" loading="lazy" src="https://res.cloudinary.com/doesupaf9/image/upload/w_120,h_120,c_fill,g_auto,q_auto,f_auto/Dark_turquoise_double_sided_1_avawqh.jpg"/><span aria-hidden="true">Dark Turquoise</span></a><a aria-current="page" class="variant-color-option" href="/products/double-sided-blue-silver-candlesticks.html"><img alt="Silver-Tone Blue Double-Sided Glass Candlesticks" loading="lazy" src="https://res.cloudinary.com/doesupaf9/image/upload/w_120,h_120,c_fill,g_auto,q_auto,f_auto/Blue_double_sided_1_xdua5v.jpg"/><span aria-hidden="true">Blue</span></a></div>
+<div class="variant-color-options" id="modalColorOptions"><a class="variant-color-option" href="/products/double-sided-white-blue-glass-candlesticks.html"><img alt="Silver-Tone White and Blue Double-Sided Glass Candlesticks" loading="lazy" src="https://res.cloudinary.com/doesupaf9/image/upload/w_240,h_240,c_pad,b_white,q_auto,f_auto/Double_sided_white_and_blue_1_gg0bsl.jpg"/><span aria-hidden="true">White and Blue</span></a><a class="variant-color-option" href="/products/double-sided-terracotta-silver-candlesticks.html"><img alt="Silver-Tone Terracotta Double-Sided Glass Candlesticks" loading="lazy" src="https://res.cloudinary.com/doesupaf9/image/upload/w_240,h_240,c_pad,b_white,q_auto,f_auto/Terracotta_double_sided_1_g38r8t.jpg"/><span aria-hidden="true">Terracotta</span></a><a class="variant-color-option" href="/products/double-sided-pearl-white-silver-candlesticks.html"><img alt="Silver-Tone Pearl White Double-Sided Glass Candlesticks" loading="lazy" src="https://res.cloudinary.com/doesupaf9/image/upload/w_240,h_240,c_pad,b_white,q_auto,f_auto/pearl_white_double_sided_1_zhlpy8.jpg"/><span aria-hidden="true">Pearl White</span></a><a class="variant-color-option" href="/products/double-sided-dark-turquoise-silver-candlesticks.html"><img alt="Silver-Tone Dark Turquoise Double-Sided Glass Candlesticks" loading="lazy" src="https://res.cloudinary.com/doesupaf9/image/upload/w_240,h_240,c_pad,b_white,q_auto,f_auto/Dark_turquoise_double_sided_1_avawqh.jpg"/><span aria-hidden="true">Dark Turquoise</span></a><a aria-current="page" class="variant-color-option" href="/products/double-sided-blue-silver-candlesticks.html"><img alt="Silver-Tone Blue Double-Sided Glass Candlesticks" loading="lazy" src="https://res.cloudinary.com/doesupaf9/image/upload/w_240,h_240,c_pad,b_white,q_auto,f_auto/Blue_double_sided_1_xdua5v.jpg"/><span aria-hidden="true">Blue</span></a></div>
 </fieldset>
 <fieldset class="variant-picker" id="modalSizeRow" style="display:none;">
 <legend class="variant-picker-legend" data-t="choose_size">Choose height</legend>
@@ -345,6 +345,12 @@ const GOLD_PLATED_CANDLESTICK_SIZES = [
   {"label": "L", "range_cm": "23-25", "range_in": "9.1-9.8", "price_ils": 862}
 ];
 
+const THIN_GLASS_CANDLESTICK_SIZES = [
+  {"label": "S", "range_cm": "17", "range_in": "6.7", "price_ils": 397},
+  {"label": "M", "range_cm": "19", "range_in": "7.5", "price_ils": 441},
+  {"label": "L", "range_cm": "22", "range_in": "8.7", "price_ils": 504}
+];
+
 const PRODUCTS = [
   {
     "id": "burgundy-glass-candlesticks",
@@ -439,58 +445,422 @@ const PRODUCTS = [
   {
     "id": "black-white-stripes-candlesticks",
     "sku": "SAW-CS-011",
-    "name_en": "Black and White Stripes Candlesticks",
-    "name_he": "זוג פמוטים מזכוכית בפסים שחור־לבן",
-    "description_en": "Handmade glass candlesticks with bold black and white stripe pattern - traditional family method candle holders.",
-    "description_he": "פמוטי זכוכית בעבודת יד עם דוגמת פסים שחור-לבן - בשיטה המסורתית המשפחתית.",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "finish": "silver-tone",
+    "name_en": "Silver-Tone Black and White Stripes Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בפסים שחור־לבן עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks with a black and white stripe pattern, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בפסים שחור־לבן, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Black and White Stripes",
+    "color_he": "פסים שחור־לבן",
     "measurements": "",
-    "price_ils": 504,
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
     "photos": [
       "Black_and_white_stripes_white_background_m4vknl",
       "Black_and_white_stripes_window_background_wft2im"
-    ]
-  },
-  {
-    "id": "gold-red-stripes-candlesticks",
-    "sku": "SAW-CS-012",
-    "name_en": "Gold and Red Stripes Candlesticks",
-    "name_he": "זוג פמוטים מזכוכית בפסים זהב־אדום",
-    "description_en": "Handmade glass candlesticks with rich gold and red stripe pattern - traditional family method candle holders.",
-    "description_he": "פמוטי זכוכית בעבודת יד עם דוגמת פסים זהב-אדום - בשיטה המסורתית המשפחתית.",
-    "measurements": "",
-    "price_ils": 504,
-    "photos": [
-      "Gold_and_red_stripes_white_background_zts3yi",
-      "Gold_and_red_stripes_window_background_cvzrhz"
-    ]
-  },
-  {
-    "id": "green-dots-candlesticks",
-    "sku": "SAW-CS-013",
-    "name_en": "Green Dots Candlesticks",
-    "name_he": "זוג פמוטים מזכוכית בנקודות ירוקות",
-    "description_en": "Handmade glass candlesticks with playful green dot pattern - traditional family method candle holders.",
-    "description_he": "פמוטי זכוכית בעבודת יד עם דוגמת נקודות ירוקות - בשיטה המסורתית המשפחתית.",
-    "measurements": "",
-    "price_ils": 504,
-    "photos": [
-      "Green_dots_white_background_vtwzqs",
-      "Green_dots_window_background_a1xifs"
-    ]
+    ],
+    "require_size_selection": true
   },
   {
     "id": "black-white-dots-candlesticks",
     "sku": "SAW-CS-014",
-    "name_en": "Black and White Dots Candlesticks",
-    "name_he": "זוג פמוטים מזכוכית בנקודות שחור־לבן",
-    "description_en": "Handmade glass candlesticks with classic black and white dot pattern - traditional family method candle holders.",
-    "description_he": "פמוטי זכוכית בעבודת יד עם דוגמת נקודות שחור-לבן - בשיטה המסורתית המשפחתית.",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "finish": "silver-tone",
+    "name_en": "Silver-Tone Black and White Dots Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בנקודות שחור־לבן עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks with a black and white dot pattern, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בנקודות שחור־לבן, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Black and White Dots",
+    "color_he": "נקודות שחור־לבן",
     "measurements": "",
-    "price_ils": 504,
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
     "photos": [
       "Black_and_white_dots_white_background_dp2ql0",
       "Black_and_white_dots_window_background_c2ylte"
-    ]
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-gold-red-stripes-silver-candlesticks",
+    "sku": "SAW-CS-036",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "finish": "silver-tone",
+    "name_en": "Silver-Tone Gold and Red Stripes Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בפסים זהב־אדום עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks with a gold and red stripe pattern, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the gold-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בפסים זהב־אדום, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון זהב.",
+    "color_en": "Gold and Red Stripes",
+    "color_he": "פסים זהב־אדום",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Gold_and_red_stripes_white_background_zts3yi",
+      "Gold_and_red_stripes_window_background_cvzrhz"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-gold-red-silver-candlesticks",
+    "sku": "SAW-CS-044",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "finish": "silver-tone",
+    "name_en": "Silver-Tone Gold and Red Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע זהב־אדום עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks in gold and red, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the gold-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע זהב־אדום, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון זהב.",
+    "color_en": "Gold and Red",
+    "color_he": "זהב־אדום",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Gold-red-front_jd7agr",
+      "Gold-red-back_uk03tz",
+      "Gold-red-side_badw6q",
+      "Gold-red-lifestyle_h7xown"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-amber-silver-candlesticks",
+    "sku": "SAW-CS-040",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "finish": "silver-tone",
+    "name_en": "Silver-Tone Amber Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע ענבר עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks in amber, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the gold-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע ענבר, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון זהב.",
+    "color_en": "Amber",
+    "color_he": "ענבר",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Front_higdkc",
+      "Back_hnm0go",
+      "Side_iodr9l",
+      "Lifestyle_so5eyh"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-brown-silver-candlesticks",
+    "sku": "SAW-CS-042",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "finish": "silver-tone",
+    "name_en": "Silver-Tone Brown Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע חום עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks in brown, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the gold-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע חום, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון זהב.",
+    "color_en": "Brown",
+    "color_he": "חום",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Front_q9dpf4",
+      "Side_iync2j",
+      "Lifestyle_bky59d"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-green-dots-silver-candlesticks",
+    "sku": "SAW-CS-037",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "finish": "silver-tone",
+    "name_en": "Silver-Tone Green Dots Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בנקודות ירוקות עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks with a green dot pattern, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the gold-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בנקודות ירוקות, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון זהב.",
+    "color_en": "Green Dots",
+    "color_he": "נקודות ירוקות",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Green_dots_white_background_vtwzqs",
+      "Green_dots_window_background_a1xifs"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-light-green-silver-candlesticks",
+    "sku": "SAW-CS-045",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "finish": "silver-tone",
+    "name_en": "Silver-Tone Light Green Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע ירוק בהיר עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks in light green, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע ירוק בהיר, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Light Green",
+    "color_he": "ירוק בהיר",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Front_pqoqxb",
+      "Back_n3hypm",
+      "Side_oi7yqv",
+      "Lifestyle_orecby"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-turquoise-green-silver-candlesticks",
+    "sku": "SAW-CS-050",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "finish": "silver-tone",
+    "name_en": "Silver-Tone Turquoise Green Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע טורקיז־ירוק עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks in turquoise green, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the gold-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע טורקיז־ירוק, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון זהב.",
+    "color_en": "Turquoise Green",
+    "color_he": "טורקיז־ירוק",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Front_qg0c1i",
+      "Side_yq24o9",
+      "Lifestyle_uzyelx"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-turquoise-silver-candlesticks",
+    "sku": "SAW-CS-047",
+    "family_id": "silver-tone-thin-glass-candlesticks",
+    "finish": "silver-tone",
+    "name_en": "Silver-Tone Turquoise Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע טורקיז עם קנים ובסיס בגוון כסף",
+    "description_en": "Handmade pair of thin glass candlesticks in turquoise, with silver-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע טורקיז, עם קנים ובסיס בגוון כסף, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Turquoise",
+    "color_he": "טורקיז",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Front_jtd8ge",
+      "Back_iqvkql",
+      "Side_hhjc1i",
+      "Lifestyle_k5uow4"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-black-white-stripes-gold-candlesticks",
+    "sku": "SAW-CS-035",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "finish": "gold-tone",
+    "name_en": "Gold-Tone Black and White Stripes Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בפסים שחור־לבן עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks with a black and white stripe pattern, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the silver-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בפסים שחור־לבן, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון כסף.",
+    "color_en": "Black and White Stripes",
+    "color_he": "פסים שחור־לבן",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Black_and_white_stripes_white_background_m4vknl",
+      "Black_and_white_stripes_window_background_wft2im"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-black-white-dots-gold-candlesticks",
+    "sku": "SAW-CS-038",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "finish": "gold-tone",
+    "name_en": "Gold-Tone Black and White Dots Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בנקודות שחור־לבן עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks with a black and white dot pattern, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the silver-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בנקודות שחור־לבן, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון כסף.",
+    "color_en": "Black and White Dots",
+    "color_he": "נקודות שחור־לבן",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Black_and_white_dots_white_background_dp2ql0",
+      "Black_and_white_dots_window_background_c2ylte"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "gold-red-stripes-candlesticks",
+    "sku": "SAW-CS-012",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "finish": "gold-tone",
+    "name_en": "Gold-Tone Gold and Red Stripes Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בפסים זהב־אדום עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks with a gold and red stripe pattern, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בפסים זהב־אדום, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Gold and Red Stripes",
+    "color_he": "פסים זהב־אדום",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Gold_and_red_stripes_white_background_zts3yi",
+      "Gold_and_red_stripes_window_background_cvzrhz"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-gold-red-gold-candlesticks",
+    "sku": "SAW-CS-043",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "finish": "gold-tone",
+    "name_en": "Gold-Tone Gold and Red Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע זהב־אדום עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks in gold and red, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע זהב־אדום, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Gold and Red",
+    "color_he": "זהב־אדום",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Gold-red-front_jd7agr",
+      "Gold-red-back_uk03tz",
+      "Gold-red-side_badw6q",
+      "Gold-red-lifestyle_h7xown"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-amber-gold-candlesticks",
+    "sku": "SAW-CS-039",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "finish": "gold-tone",
+    "name_en": "Gold-Tone Amber Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע ענבר עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks in amber, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע ענבר, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Amber",
+    "color_he": "ענבר",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Front_higdkc",
+      "Back_hnm0go",
+      "Side_iodr9l",
+      "Lifestyle_so5eyh"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-brown-gold-candlesticks",
+    "sku": "SAW-CS-041",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "finish": "gold-tone",
+    "name_en": "Gold-Tone Brown Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע חום עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks in brown, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע חום, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Brown",
+    "color_he": "חום",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Front_q9dpf4",
+      "Side_iync2j",
+      "Lifestyle_bky59d"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "green-dots-candlesticks",
+    "sku": "SAW-CS-013",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "finish": "gold-tone",
+    "name_en": "Gold-Tone Green Dots Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בנקודות ירוקות עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks with a green dot pattern, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בנקודות ירוקות, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Green Dots",
+    "color_he": "נקודות ירוקות",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Green_dots_white_background_vtwzqs",
+      "Green_dots_window_background_a1xifs"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-light-green-gold-candlesticks",
+    "sku": "SAW-CS-046",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "finish": "gold-tone",
+    "name_en": "Gold-Tone Light Green Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע ירוק בהיר עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks in light green, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע ירוק בהיר, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Light Green",
+    "color_he": "ירוק בהיר",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Front_sl2qsy",
+      "Back_nerfvd",
+      "Side_gisbk7",
+      "Lifestyle_by75fu"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-turquoise-green-gold-candlesticks",
+    "sku": "SAW-CS-049",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "finish": "gold-tone",
+    "name_en": "Gold-Tone Turquoise Green Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע טורקיז־ירוק עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks in turquoise green, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע טורקיז־ירוק, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים.",
+    "color_en": "Turquoise Green",
+    "color_he": "טורקיז־ירוק",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Front_qg0c1i",
+      "Side_yq24o9",
+      "Lifestyle_uzyelx"
+    ],
+    "require_size_selection": true
+  },
+  {
+    "id": "thin-turquoise-gold-candlesticks",
+    "sku": "SAW-CS-048",
+    "family_id": "gold-tone-thin-glass-candlesticks",
+    "finish": "gold-tone",
+    "name_en": "Gold-Tone Turquoise Thin Glass Candlesticks",
+    "name_he": "זוג פמוטים מזכוכית דקה בצבע טורקיז עם קנים ובסיס בגוון זהב",
+    "description_en": "Handmade pair of thin glass candlesticks in turquoise, with gold-tone sockets and base, crafted in our studio in Israel. Available in three heights. The photos show the silver-tone version of this color.",
+    "description_he": "זוג פמוטים בעבודת יד מזכוכית דקה בצבע טורקיז, עם קנים ובסיס בגוון זהב, מיוצרים בסטודיו שלנו בישראל. זמינים בשלושה גבהים. בתמונות מופיע אותו צבע עם קנים ובסיס בגוון כסף.",
+    "color_en": "Turquoise",
+    "color_he": "טורקיז",
+    "measurements": "",
+    "price_ils": 397,
+    "sizes": THIN_GLASS_CANDLESTICK_SIZES,
+    "photos": [
+      "Front_jtd8ge",
+      "Back_iqvkql",
+      "Side_hhjc1i",
+      "Lifestyle_k5uow4"
+    ],
+    "require_size_selection": true
   },
   {
     "id": "double-sided-white-blue-glass-candlesticks",
@@ -934,7 +1304,7 @@ const PRODUCTS = [
 
   const SECTION_KEYS = ["products"];
   const SECTION_PRODUCT_IDS = {
-    "products": ["burgundy-glass-candlesticks", "gold-colorful-glass-candlesticks", "white-glass-candlesticks", "glass-circle-candlesticks", "clear-round-glass-candlesticks", "clear-rectangular-glass-candlesticks", "black-white-stripes-candlesticks", "gold-red-stripes-candlesticks", "green-dots-candlesticks", "black-white-dots-candlesticks", "double-sided-white-blue-glass-candlesticks", "double-sided-terracotta-silver-candlesticks", "double-sided-pearl-white-silver-candlesticks", "double-sided-dark-turquoise-silver-candlesticks", "double-sided-blue-silver-candlesticks", "double-sided-white-blue-gold-candlesticks", "double-sided-terracotta-gold-candlesticks", "double-sided-pearl-white-gold-candlesticks", "double-sided-dark-turquoise-gold-candlesticks", "double-sided-blue-gold-candlesticks", "white-silver-plated-glass-candlesticks", "red-silver-plated-glass-candlesticks", "blue-silver-plated-glass-candlesticks", "green-silver-plated-glass-candlesticks", "black-silver-plated-glass-candlesticks", "blue-green-silver-plated-glass-candlesticks", "earth-silver-plated-glass-candlesticks", "blue-gold-plated-glass-candlesticks", "blue-green-gold-plated-glass-candlesticks", "red-gold-plated-glass-candlesticks", "orange-gold-plated-glass-candlesticks", "earth-gold-plated-glass-candlesticks", "black-gold-plated-glass-candlesticks", "green-gold-plated-glass-candlesticks"],
+    "products": ["burgundy-glass-candlesticks", "gold-colorful-glass-candlesticks", "white-glass-candlesticks", "glass-circle-candlesticks", "clear-round-glass-candlesticks", "clear-rectangular-glass-candlesticks", "black-white-stripes-candlesticks", "black-white-dots-candlesticks", "thin-light-green-silver-candlesticks", "thin-turquoise-silver-candlesticks", "gold-red-stripes-candlesticks", "thin-gold-red-gold-candlesticks", "thin-amber-gold-candlesticks", "thin-brown-gold-candlesticks", "green-dots-candlesticks", "thin-light-green-gold-candlesticks", "thin-turquoise-green-gold-candlesticks", "double-sided-white-blue-glass-candlesticks", "double-sided-terracotta-silver-candlesticks", "double-sided-pearl-white-silver-candlesticks", "double-sided-dark-turquoise-silver-candlesticks", "double-sided-blue-silver-candlesticks", "double-sided-white-blue-gold-candlesticks", "double-sided-terracotta-gold-candlesticks", "double-sided-pearl-white-gold-candlesticks", "double-sided-dark-turquoise-gold-candlesticks", "double-sided-blue-gold-candlesticks", "white-silver-plated-glass-candlesticks", "red-silver-plated-glass-candlesticks", "blue-silver-plated-glass-candlesticks", "green-silver-plated-glass-candlesticks", "black-silver-plated-glass-candlesticks", "blue-green-silver-plated-glass-candlesticks", "earth-silver-plated-glass-candlesticks", "blue-gold-plated-glass-candlesticks", "blue-green-gold-plated-glass-candlesticks", "red-gold-plated-glass-candlesticks", "orange-gold-plated-glass-candlesticks", "earth-gold-plated-glass-candlesticks", "black-gold-plated-glass-candlesticks", "green-gold-plated-glass-candlesticks"],
   };
 
   const T_PAGE = {
@@ -942,7 +1312,7 @@ const PRODUCTS = [
       guide_tag:   'Before You Order',
       guide_title: 'Choosing Your Candlesticks',
       guide_q1:    'What sizes do the candlesticks come in?',
-      guide_a1:    'The candlesticks are sold as a pair in three heights: S (14-18 cm), M (19-22 cm) and L (23-25 cm). A taller L pair stands out as a centerpiece on a large Shabbat table, while S and M suit a smaller table or a shelf. Every pair is handmade glass, made to order in our studio in Israel.',
+      guide_a1:    'The candlesticks are sold as a pair in three heights: S (14-18 cm), M (19-22 cm) and L (23-25 cm). Our thin glass candlesticks are made as S (17 cm), M (19 cm) and L (22 cm). A taller L pair stands out as a centerpiece on a large Shabbat table, while S and M suit a smaller table or a shelf. Every pair is handmade glass, made to order in our studio in Israel.',
       guide_q2:    'Are the silver-plated candlesticks solid silver?',
       guide_a2:    'No. They are handmade glass finished with 925 silver plating, which gives the look and weight of silver at a lower price than solid silver.',
       guide_q3:    'How long does an order take and what does shipping cost?',
@@ -1020,7 +1390,7 @@ const PRODUCTS = [
       guide_tag:   'לפני שמזמינים',
       guide_title: 'בחירת הפמוטים',
       guide_q1:    'באילו גדלים מגיעים הפמוטים?',
-      guide_a1:    'הפמוטים נמכרים כזוג בשלושה גבהים: S (14-18 ס״מ), M (19-22 ס״מ) ו-L (23-25 ס״מ). זוג L גבוה בולט כמרכז שולחן השבת, וגדלים S ו-M מתאימים לשולחן קטן יותר או למדף. כל זוג עשוי זכוכית בעבודת יד ומיוצר בהזמנה בסטודיו שלנו בישראל.',
+      guide_a1:    'הפמוטים נמכרים כזוג בשלושה גבהים: S (14-18 ס״מ), M (19-22 ס״מ) ו-L (23-25 ס״מ). הפמוטים מזכוכית דקה מגיעים ב-S (17 ס״מ), M (19 ס״מ) ו-L (22 ס״מ). זוג L גבוה בולט כמרכז שולחן השבת, וגדלים S ו-M מתאימים לשולחן קטן יותר או למדף. כל זוג עשוי זכוכית בעבודת יד ומיוצר בהזמנה בסטודיו שלנו בישראל.',
       guide_q2:    'האם הפמוטים המצופים עשויים כסף מלא?',
       guide_a2:    'לא. אלה פמוטי זכוכית בעבודת יד עם ציפוי כסף 925, שמעניק את המראה והמשקל של כסף במחיר נמוך מכסף מלא.',
       guide_q3:    'כמה זמן לוקחת הזמנה ומה עלות המשלוח?',
@@ -1313,7 +1683,7 @@ const PRODUCTS = [
     return l === 'he' ? measurements.replace(' cm', ' ס״מ') : measurements;
   }
 
-  // The double-sided candlesticks come in each glass color twice, once per
+  // The double-sided and thin glass candlesticks come in each glass color twice, once per
   // sockets & base tone, as two families (one per finish). Switching the tone
   // moves to the same color in the other family.
   const FINISHES = [
@@ -1365,7 +1735,7 @@ const PRODUCTS = [
         return `<button type="button" class="variant-color-option" aria-pressed="${idx === currentModalIdx ? 'true' : 'false'}"
                         aria-label="${escapeAttr(T_PAGE[l].choose_color + ': ' + color)}"
                         data-product-id="${item.id}" onclick="selectModalColor(${idx})">
-                  <img src="${CDN}/w_120,h_120,c_fill,g_auto,q_auto,f_auto/${item.photos[0]}.jpg"
+                  <img src="${CDN}/w_240,h_240,c_pad,b_white,q_auto,f_auto/${item.photos[0]}.jpg"
                        alt="" loading="lazy" />
                   <span>${escapeHtml(color)}</span>
                 </button>`;

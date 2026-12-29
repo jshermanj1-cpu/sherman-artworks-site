@@ -86,6 +86,21 @@ def has_page(p):
     return p.get("active") is not False and p.get("category") not in NO_PAGE
 
 
+def own_card(p):
+    """Whether a product gets a card of its own in the shop grids.
+
+    A thin glass candlestick photographed in one tone only is sold in the other
+    tone with the same photos, and "photos_show" names the tone they show. It
+    is chosen in the product window and has its own page, whose description says
+    what the photos show. A card, or a feed item (_merchant_feed.py), would
+    repeat its twin's picture with the wrong metal in it. Once it has photos of
+    its own, set them, drop "photos_show" and its note, add the id to
+    SECTION_PRODUCT_IDS and to its ProductGroup JSON-LD in the category page,
+    and rerun the chain.
+    """
+    return not p.get("photos_show")
+
+
 def card_name(p, name_html):
     """A card heading's content. The name links to the product's own page, the
     crawlable path to it; in a browser the whole card opens that page."""
@@ -183,12 +198,12 @@ def process(page, alt_phrase, products, check):
     src = path.read_text(encoding="utf-8")
     lo, hi = grid_region(src, page)
     byphoto = {}
-    for p in products:
+    for p in filter(own_card, products):
         for ph in (p.get("photos") or []):
             byphoto.setdefault(ph, p)
 
     mine = [p for p in products
-            if page in (p.get("pages") or []) and p.get("active") is not False]
+            if page in (p.get("pages") or []) and p.get("active") is not False and own_card(p)]
     byid = {p["id"]: p for p in products}
     seen, updated, dropped = set(), 0, 0
     out = src

@@ -23,7 +23,7 @@ from pathlib import Path
 from _usd import usd_from_ils
 
 # Card names link to each product's own page, exactly as on the landing page.
-from _static_cards import card_name
+from _static_cards import card_name, own_card
 
 SITE = Path(__file__).parent
 BASE = "https://shermanartworks.com"
@@ -861,7 +861,7 @@ def main():
         source_path.write_text(source, encoding="utf-8")
         buckets = split(cat, items)
         for kind, cfg in cat["pages"].items():
-            build(cat, kind, cfg, source, buckets[kind])
+            build(cat, kind, cfg, source, [p for p in buckets[kind] if own_card(p)])
 
 
 if __name__ == "__main__":

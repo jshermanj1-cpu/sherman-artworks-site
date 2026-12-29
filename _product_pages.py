@@ -743,10 +743,13 @@ def fill_window(body, p, family, twins, lang, site, page_t):
     # Choices that are other products: links to their pages.
     current = ' aria-current="page"'
     options = find("modalColorOptions")
+    # Candlesticks are tall: pad their photos to a square, as candlesticks.html
+    # does, because a crop cuts off the cups and bases.
+    square = "w_240,h_240,c_pad,b_white" if p["category"] == "candlesticks" else "w_120,h_120,c_fill,g_auto"
     if options and len(family) > 1:
         put(options, "".join(
             f'<a class="variant-color-option" href="{page_path(x, lang)}"{current if x["id"] == p["id"] else ""}>'
-            f'<img src="{image(x["photos"][0], "w_120,h_120,c_fill,g_auto,q_auto,f_auto")}" alt="{e(name(x, lang))}" loading="lazy" />'
+            f'<img src="{image(x["photos"][0], square + ",q_auto,f_auto")}" alt="{e(name(x, lang))}" loading="lazy" />'
             f'<span aria-hidden="true">{e(color(x, lang))}</span></a>' for x in family))
         show(find("modalColorRow"), True)
     options = find("modalFinishOptions")
@@ -885,6 +888,29 @@ def catalogue(src):
     return nodes
 
 
+def category_node(p, ctx, lang):
+    """This product's entry in its category page's JSON-LD.
+
+    A product shown with its twin's photos ("photos_show") has no card on the
+    category page, so no entry there either: markup may only name what the page
+    shows. It takes its twin's, with its own skus and prices.
+    """
+    nodes = ctx["catalogue"]
+    if p["id"] in nodes:
+        return nodes[p["id"]]
+    twin = next((x for x in ctx["items"] if p.get("photos_show") and x["id"] in nodes
+                 and x.get("finish") == p["photos_show"] and x.get("color_en") == p["color_en"]
+                 and x.get("family_id") == p["family_id"].replace(p["finish"], p["photos_show"])), None)
+    if not twin:
+        raise RuntimeError(f"{lang} {ctx['landing']}: no structured data for {p['id']}")
+    node = json.loads(json.dumps(nodes[twin["id"]]).replace(twin["id"], p["id"]).replace(twin["sku"], p["sku"]))
+    if [o["mpn"] for o in node["offers"]] != [s["sku"] for s in p["sizes"]]:
+        raise RuntimeError(f"{p['id']}: its sizes differ from {twin['id']}'s")
+    for offer, size in zip(node["offers"], p["sizes"]):
+        offer["price"] = str(size["price_ils"])
+    return node
+
+
 def subpage(p, split_pages):
     """The subcategory page a product's breadcrumb passes through, if the shop has one.
 
@@ -929,10 +955,7 @@ def build_window(p, lang, ctx):
     if guide and "<section" not in guide.group(0)[8:]:
         out = out[:guide.start()] + out[guide.end():]
 
-    nodes = ctx["catalogue"]
-    if p["id"] not in nodes:
-        raise RuntimeError(f"{lang} {ctx['landing']}: no structured data for {p['id']}")
-    ld = jsonld_html([product_node(p, lang, nodes[p["id"]]),
+    ld = jsonld_html([product_node(p, lang, category_node(p, ctx, lang)),
                       crumbs_jsonld(ctx["crumbs"], p, lang)], ctx["graph"])
     out = new_head(out, p, lang, ld)
     out = twin_toggles(out, p, ctx["landing"])
