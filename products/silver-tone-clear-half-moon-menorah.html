@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/site.css?v=20261202a" />
+  <link rel="stylesheet" href="/css/site.css?v=20261229a" />
   <link rel="stylesheet" href="/css/cart.css?v=20261117a" />
   <style>
     /* "Something else in mind?" note above the pickers. */
@@ -69,6 +69,11 @@
     .pp-inner .modal-main-img { max-height: 70vh; }
     .pp-inner .modal-info { max-height: none; overflow: visible; }
     .pp-inner .modal-name { font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
+    /* The price sits under the name: a click from a Shopping listing has to land
+       on its price without scrolling. */
+    .pp-inner .modal-name, .pp-inner .modal-name-alt { order: -2; }
+    .pp-inner .modal-specs { order: -1; margin-bottom: 1rem; }
+    .pp-inner .modal-cta-stack { margin-top: 1rem; }
     a.variant-size-option, a.variant-color-option { display: block; text-decoration: none; color: inherit; }
     a.variant-size-option[aria-current="page"] .variant-size-content,
     a.variant-color-option[aria-current="page"] { border-color: var(--gold); background: #faf7f2; box-shadow: 0 0 0 1px var(--gold); }
@@ -92,7 +97,7 @@
   <div class="top-bar-group">
     <button id="btnEN" class="toggle-btn" onclick="setLang('en')">EN</button>
     <span class="top-divider">|</span>
-    <button id="btnHE" class="toggle-btn" onclick="localStorage.setItem('sa_lang','he');location.href='/he/products/silver-tone-clear-half-moon-menorah.html'">עברית</button>
+    <button id="btnHE" class="toggle-btn" onclick="localStorage.setItem('sa_lang','he');location.href='/he/products/silver-tone-clear-half-moon-menorah.html'+location.search">עברית</button>
   </div>
   <div class="top-bar-group">
     <button id="btnILS" class="toggle-btn" onclick="setCurrency('ILS')">&#8362; ILS</button>
@@ -455,7 +460,7 @@ const T_PAGE = {
 };
 </script>
 <script src="/js/site.js?v=20261214a"></script>
-<script src="/js/cart.js?v=20261202b"></script>
+<script src="/js/cart.js?v=20261229a"></script>
 <script>
 // This page's product, for js/cart.js and the price below.
 var PP = {"id": "silver-tone-clear-half-moon-menorah", "sku": "SAW-HN-003", "name": "Silver-Tone Clear Glass Half-Moon Hanukkah Menorah", "name_en": "Silver-Tone Clear Glass Half-Moon Hanukkah Menorah", "name_he": "חנוכיה חצי עיגול מזכוכית שקופה עם קנים ובסיס בגוון כסף", "color_en": "Clear", "price_ils": 1248, "photos": ["2A5122CB-4A50-418F-B48E-5BC43B361568_ebt4zv", "D199294E-ADDF-48CE-8CD8-09F0C4A8D643_qft7pd", "Clear_half_moon_3_hwjdft", "Clear_half_moon_background_jy9pgu"], "page": "products/silver-tone-clear-half-moon-menorah.html", "photo_alt": "Silver-Tone Clear Glass Half-Moon Hanukkah Menorah - photo {n} of 4"};

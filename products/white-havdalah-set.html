@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/site.css?v=20261202a" />
+  <link rel="stylesheet" href="/css/site.css?v=20261229a" />
   <link rel="stylesheet" href="/css/cart.css?v=20261117a" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","@id":"https://shermanartworks.com/products/white-havdalah-set.html#product","url":"https://shermanartworks.com/products/white-havdalah-set.html","name":"925 Silver-Plated White Havdalah Set","description":"Handmade white glass Havdalah set with 925 silver plating, crafted in our studio in Israel.","image":["https://res.cloudinary.com/doesupaf9/image/upload/w_1200,q_auto,f_auto/Havdala_white_set_wnymec.jpg"],"color":"White","material":"Glass/925 silver plating","sku":"SAW-HS-003","mpn":"SAW-HS-003","brand":{"@type":"Brand","name":"Sherman Art Works"},"itemCondition":"https://schema.org/NewCondition","inProductGroupWithID":"classic-havdalah-sets","offers":{"@type":"Offer","priceCurrency":"ILS","price":"1504","availability":"https://schema.org/InStock","shippingDetails":[{"@type":"OfferShippingDetails","deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":1,"maxValue":14,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":1,"maxValue":16,"unitCode":"DAY"}},"shippingRate":{"@type":"MonetaryAmount","value":35,"currency":"ILS"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":"IL"}},{"@type":"OfferShippingDetails","deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":1,"maxValue":14,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":1,"maxValue":16,"unitCode":"DAY"}},"shippingRate":{"@type":"MonetaryAmount","value":45,"currency":"USD"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":["US","GB","CA","AU","FR","DE"]}}],"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":["IL","US","GB","CA","AU","FR","DE"],"returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":14,"returnMethod":"https://schema.org/ReturnByMail","returnFees":"https://schema.org/ReturnFeesCustomerResponsibility"},"mpn":"SAW-HS-003","url":"https://shermanartworks.com/products/white-havdalah-set.html","seller":{"@id":"https://shermanartworks.com/#seller"},"itemCondition":"https://schema.org/NewCondition"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Sherman Art Works","item":"https://shermanartworks.com"},{"@type":"ListItem","position":2,"name":"Havdalah Sets","item":"https://shermanartworks.com/havdalah-sets.html"},{"@type":"ListItem","position":3,"name":"925 Silver-Plated Havdalah Sets","item":"https://shermanartworks.com/havdalah-sets-silver-plated.html"},{"@type":"ListItem","position":4,"name":"925 Silver-Plated White Havdalah Set","item":"https://shermanartworks.com/products/white-havdalah-set.html"}]}</script>
@@ -45,6 +45,11 @@
     .pp-inner .modal-main-img { max-height: 70vh; }
     .pp-inner .modal-info { max-height: none; overflow: visible; }
     .pp-inner .modal-name { font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
+    /* The price sits under the name: a click from a Shopping listing has to land
+       on its price without scrolling. */
+    .pp-inner .modal-name, .pp-inner .modal-name-alt { order: -2; }
+    .pp-inner .modal-specs { order: -1; margin-bottom: 1rem; }
+    .pp-inner .modal-cta-stack { margin-top: 1rem; }
     a.variant-size-option, a.variant-color-option { display: block; text-decoration: none; color: inherit; }
     a.variant-size-option[aria-current="page"] .variant-size-content,
     a.variant-color-option[aria-current="page"] { border-color: var(--gold); background: #faf7f2; box-shadow: 0 0 0 1px var(--gold); }
@@ -61,7 +66,7 @@
 <body>
 <div class="shipping-banner" data-t="shipping_banner" role="note">✦ Custom Orders Are Welcome ✦</div>
 <div class="top-bar">
-  <div class="top-bar-group"><button id="btnEN" class="toggle-btn" onclick="setLang('en')">EN</button><span class="top-divider">|</span><button id="btnHE" class="toggle-btn" onclick="localStorage.setItem('sa_lang','he');location.href='/he/products/white-havdalah-set.html'">עברית</button></div>
+  <div class="top-bar-group"><button id="btnEN" class="toggle-btn" onclick="setLang('en')">EN</button><span class="top-divider">|</span><button id="btnHE" class="toggle-btn" onclick="localStorage.setItem('sa_lang','he');location.href='/he/products/white-havdalah-set.html'+location.search">עברית</button></div>
   <div class="top-bar-group"><button id="btnILS" class="toggle-btn" onclick="setCurrency('ILS')">&#8362; ILS</button><span class="top-divider">|</span><button id="btnUSD" class="toggle-btn" onclick="setCurrency('USD')">$ USD</button><span id="rateNote"></span></div>
 </div>
 <div class="nav-wrap">
@@ -226,7 +231,7 @@ const T_PAGE = {
 };
 </script>
 <script src="/js/site.js?v=20261214a"></script>
-<script src="/js/cart.js?v=20261202b"></script>
+<script src="/js/cart.js?v=20261229a"></script>
 <script>
 const SECTION_KEYS = ["products"];
 const SECTIONS = {
@@ -239,6 +244,28 @@ const SECTIONS = {
 // window code above is the shop page's own, so the price, the options and Add
 // to Cart work exactly as they do in the window there.
 currentModalIdx = PRODUCTS.findIndex(function (p) { return p.id === "white-havdalah-set"; });
+// ?variant=<feed id> opens the page on that size: a Shopping listing is one size
+// at one price, and the click has to land on both. An id this product does not
+// have picks nothing. The address follows the shopper's own choice, so a reload,
+// a shared link and the language toggle keep it.
+(function () {
+  var p = PRODUCTS[currentModalIdx];
+  if (!p || !p.sizes || !p.sizes.length) return;
+  function variantId(size) {
+    return p.id + '-' + String(size.label).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+  var wanted = new URLSearchParams(location.search).get('variant');
+  var i = p.sizes.findIndex(function (s) { return variantId(s) === wanted; });
+  if (i >= 0) currentSizeIdx = i;
+  document.addEventListener('change', function (e) {
+    if (e.target.id !== 'modalSize' && e.target.name !== 'modalSizeOption') return;
+    var params = new URLSearchParams(location.search);
+    var size = p.sizes[currentSizeIdx];
+    if (size) params.set('variant', variantId(size)); else params.delete('variant');
+    var query = params.toString();
+    history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
+  });
+})();
 // Any other product opens on its own page; this one is already open.
 function openModal(idx) {
   if (PRODUCTS[idx] && idx !== currentModalIdx) location.href = productPageUrl(PRODUCTS[idx]);

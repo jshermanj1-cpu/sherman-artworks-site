@@ -758,6 +758,12 @@ nav {
 }
 .modal-cta.primary   { background: var(--green); color: #fff; border: 2px solid var(--green); }
 .modal-cta.primary:hover   { background: #1da851; border-color: #1da851; }
+/* The picked price on Add to Cart (js/cart.js _syncCtaPrice). */
+.cta-price { white-space: nowrap; font-size: 0.9rem; font-weight: 700; letter-spacing: 0.02em;
+  padding-left: 0.6rem; margin-left: 0.1rem; border-left: 1px solid currentColor; }
+/* The figure itself is left-to-right (dir="ltr"), so the divider needs its side named. */
+[dir="rtl"] .cta-price { padding: 0 0.6rem 0 0; margin: 0 0.1rem 0 0; border-left: 0; border-right: 1px solid currentColor; }
+.cta-price:empty { display: none; }
 .modal-cta.secondary { background: transparent; color: var(--dark); border: 2px solid var(--border); }
 .modal-cta.secondary:hover { border-color: var(--dark); }
 .modal-shipping-note   { margin-top: 0.9rem; font-size: 0.78rem; line-height: 1.55; color: var(--brown); }

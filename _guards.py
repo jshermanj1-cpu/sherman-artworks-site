@@ -299,8 +299,10 @@ def feed_prices():
     "Mismatched value (price)" on nearly half the catalogue.
 
     A shopper following an ad has to find the advertised price on the page it
-    lands on, so this compares by URL fragment rather than by sku - that is the
-    thing Google actually resolves.
+    lands on, so each item is looked up on the page its link opens: the offer
+    with the item's MPN must be there, at the item's price, and a sized item's
+    link must be that very offer's url (?variant=<g:id>), which is what makes
+    the page open on the listed size.
     """
     import xml.etree.ElementTree as ET
 
@@ -333,66 +335,62 @@ def feed_prices():
     def items_of(filename):
         return ET.parse(str(SITE / filename)).getroot().findall("./channel/item")
 
-    # Landing-page offers indexed by the fragment Google resolves them at.
-    offered = {}
-    for path in {
-        (item.findtext(ns + "link") or "").split("#")[0].replace(BASE + "/", "")
-        for filename, _currency, _to in present
-        for item in items_of(filename)
-    }:
+    # Every landing page's offers, by MPN.
+    cache = {}
+
+    def offers_on(path):
+        if path in cache:
+            return cache[path]
+        found = cache[path] = {}
         page = SITE / path
         if not page.exists():
-            continue
+            return found
+
+        def collect(node):
+            if node.get("@type") != "Product":
+                return
+            offers = node.get("offers")
+            for offer in offers if isinstance(offers, list) else [offers]:
+                if isinstance(offer, dict) and price_of(offer) is not None:
+                    found[offer.get("mpn") or node.get("mpn")] = offer
+
         for raw in re.findall(
                 r'<script type="application/ld\+json">(.*?)</script>',
                 page.read_text(encoding="utf-8"), re.S):
             try:
-                data = json.loads(raw)
+                walk(json.loads(raw), collect)
             except ValueError:
                 continue  # "JSON-LD parses" already reports this
-
-            def collect(node):
-                if node.get("@type") != "Product":
-                    return
-                url = node.get("url") or ""
-                if "#" not in url:
-                    return
-                offers = node.get("offers")
-                offers = offers if isinstance(offers, list) else [offers]
-                seen = offered.setdefault((path, url.split("#", 1)[1]), set())
-                for offer in offers:
-                    if isinstance(offer, dict) and price_of(offer) is not None:
-                        seen.add(price_of(offer))
-
-            walk(data, collect)
+        return found
 
     missing, mismatched, miscurrency = [], [], []
     for filename, currency, to_market in present:
         for item in items_of(filename):
             item_id = item.findtext(ns + "id")
             link = item.findtext(ns + "link") or ""
-            if "#" not in link:
-                continue
-            page, fragment = link.replace(BASE + "/", "").split("#", 1)
+            path, _, query = link.replace(BASE + "/", "").partition("?")
             raw = (item.findtext(ns + "price") or "").split()
             try:
                 want = float(raw[0])
             except (IndexError, ValueError):
+                mismatched.append((filename, item_id, 0, currency, []))
                 continue
             # A feed targeted at one country must quote one currency. Mixing
             # them is what a half-finished second market looks like.
             if len(raw) < 2 or raw[1] != currency:
                 miscurrency.append((filename, item_id, " ".join(raw)))
                 continue
-            found = offered.get((page, fragment))
-            if found is None:
-                missing.append((item_id, page, fragment))
-            elif want not in {to_market(ils) for ils in found}:
+            offer = offers_on(path).get(item.findtext(ns + "mpn"))
+            sized = item.find(ns + "size") is not None
+            if (offer is None or offer.get("url") != link
+                    or query != ("variant=" + item_id if sized else "")):
+                missing.append((filename, item_id, link))
+            elif to_market(price_of(offer)) != want:
                 mismatched.append((filename, item_id, want, currency,
-                                   sorted(to_market(ils) for ils in found)))
+                                   [to_market(price_of(offer))]))
 
     record("Feed items resolve to a product on their landing page", missing,
-           "%s -> %s#%s" % missing[0] if missing else "")
+           "%s: %s -> %s" % missing[0] if missing else "")
     record("Feeds quote one currency each", miscurrency,
            "%s: %s is %s" % miscurrency[0] if miscurrency else "")
     record("Feed prices match the landing page", mismatched,

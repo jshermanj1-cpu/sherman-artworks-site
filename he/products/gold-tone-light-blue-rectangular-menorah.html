@@ -28,7 +28,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Varela+Round&amp;display=swap" rel="stylesheet"/>
-<link href="/css/site.css?v=20261202a" rel="stylesheet"/>
+<link href="/css/site.css?v=20261229a" rel="stylesheet"/>
 <link href="/css/cart.css?v=20261117a" rel="stylesheet"/>
 <style>
     /* "Something else in mind?" note above the pickers. */
@@ -72,6 +72,11 @@
     .pp-inner .modal-main-img { max-height: 70vh; }
     .pp-inner .modal-info { max-height: none; overflow: visible; }
     .pp-inner .modal-name { font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
+    /* The price sits under the name: a click from a Shopping listing has to land
+       on its price without scrolling. */
+    .pp-inner .modal-name, .pp-inner .modal-name-alt { order: -2; }
+    .pp-inner .modal-specs { order: -1; margin-bottom: 1rem; }
+    .pp-inner .modal-cta-stack { margin-top: 1rem; }
     a.variant-size-option, a.variant-color-option { display: block; text-decoration: none; color: inherit; }
     a.variant-size-option[aria-current="page"] .variant-size-content,
     a.variant-color-option[aria-current="page"] { border-color: var(--gold); background: #faf7f2; box-shadow: 0 0 0 1px var(--gold); }
@@ -91,9 +96,9 @@
 <div class="shipping-banner" data-t="shipping_banner" role="note">✦  הזמנות בהתאמה אישית מתקבלות בשמחה  ✦</div>
 <div class="top-bar">
 <div class="top-bar-group">
-<button class="toggle-btn" id="btnEN" onclick="localStorage.setItem('sa_lang','en');location.href='/products/gold-tone-light-blue-rectangular-menorah.html'">EN</button>
+<button class="toggle-btn" id="btnEN" onclick="localStorage.setItem('sa_lang','en');location.href='/products/gold-tone-light-blue-rectangular-menorah.html'+location.search">EN</button>
 <span class="top-divider">|</span>
-<button class="toggle-btn active" id="btnHE" onclick="localStorage.setItem('sa_lang','he');location.href='/he/products/gold-tone-light-blue-rectangular-menorah.html'">עברית</button>
+<button class="toggle-btn active" id="btnHE" onclick="localStorage.setItem('sa_lang','he');location.href='/he/products/gold-tone-light-blue-rectangular-menorah.html'+location.search">עברית</button>
 </div>
 <div class="top-bar-group">
 <button class="toggle-btn" id="btnILS" onclick="setCurrency('ILS')">₪ ILS</button>
@@ -451,7 +456,7 @@ const T_PAGE = {
 };
 </script>
 <script src="/js/site.js?v=20261214a"></script>
-<script src="/js/cart.js?v=20261202b"></script>
+<script src="/js/cart.js?v=20261229a"></script>
 <script>
 // This page's product, for js/cart.js and the price below.
 var PP = {"id": "gold-tone-light-blue-rectangular-menorah", "sku": "SAW-HN-026", "name": "חנוכיה מלבנית מזכוכית בצבע כחול בהיר עם קנים ובסיס בגוון זהב", "name_en": "Gold-Tone Light Blue Glass Rectangular Hanukkah Menorah", "name_he": "חנוכיה מלבנית מזכוכית בצבע כחול בהיר עם קנים ובסיס בגוון זהב", "color_en": "Light Blue", "price_ils": 1248, "photos": ["Light_blue_rectangle_1_xu5kjt", "Light_blue_rectangle_2_sgqnuu", "Light_blue_rectangle_3_n9gynq", "Light_blue_rectangle_background_nim46w"], "page": "he/products/gold-tone-light-blue-rectangular-menorah.html", "photo_alt": "חנוכיה מלבנית מזכוכית בצבע כחול בהיר עם קנים ובסיס בגוון זהב - תמונה {n} מתוך 4"};

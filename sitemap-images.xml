@@ -4,18 +4,6 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://shermanartworks.com/</loc>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_440,c_pad,b_white,q_auto,f_auto/Blue_half_moon_1_e0o5wz.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Blue_half_moon_1_e0o5wz.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_440,c_pad,b_white,q_auto,f_auto/Milky_White_rectangle_1_k0jjem.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Milky_White_rectangle_1_k0jjem.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_440,c_pad,b_white,q_auto,f_auto/Emerald_green_trapeze_1_wsf6hm.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Emerald_green_trapeze_1_wsf6hm.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_440,c_pad,b_white,q_auto,f_auto/Rose_gold_half_moon_1_ubcvyo.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Rose_gold_half_moon_1_ubcvyo.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_440,c_pad,b_white,q_auto,f_auto/Clear_rectangle_1_keun1e.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Clear_rectangle_1_keun1e.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_440,c_pad,b_white,q_auto,f_auto/Turquoise_trapeze_1_mckfrc.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Turquoise_trapeze_1_mckfrc.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_600,c_pad,b_rgb:f5f0e8,q_auto,f_auto/Cover_silver_Magen_David_with_name_adq1oi.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Cover_silver_Magen_David_with_name_adq1oi.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_600,c_pad,b_auto:border,q_auto,f_auto/Jerusalem_and_lion_horn_cf0ysz.jpg</image:loc></image:image>
@@ -1370,8 +1358,8 @@
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Black_high_cup_gold_1_cac44i.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/Ceramic_cup_menorah_white_background_kvyw2b.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Ceramic_cup_menorah_white_background_kvyw2b.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/Orange_plate_cup_white_background_hmvdcr.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Orange_plate_cup_white_background_hmvdcr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/Colorful_cup_2_qsmx5h.jpg</image:loc></image:image>
+    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Colorful_cup_2_qsmx5h.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://shermanartworks.com/shabbat-candlesticks-guide.html</loc>
@@ -1491,8 +1479,8 @@
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Kudu_menorah_joe2bm.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/2510F8BA-2BF5-4BB0-B67F-C9AFB537F6C8_jpx0wa.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/2510F8BA-2BF5-4BB0-B67F-C9AFB537F6C8_jpx0wa.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/goblet-menorah_va4q5g.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/goblet-menorah_va4q5g.jpg</image:loc></image:image>
+    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/Menorah_cup1_pjzd3s.jpg</image:loc></image:image>
+    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Menorah_cup1_pjzd3s.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/Ceramic_cup_menorah_white_background_kvyw2b.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Ceramic_cup_menorah_white_background_kvyw2b.jpg</image:loc></image:image>
   </url>
@@ -8084,18 +8072,6 @@
   </url>
   <url>
     <loc>https://shermanartworks.com/he/</loc>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_440,c_pad,b_white,q_auto,f_auto/Blue_half_moon_1_e0o5wz.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Blue_half_moon_1_e0o5wz.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_440,c_pad,b_white,q_auto,f_auto/Milky_White_rectangle_1_k0jjem.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Milky_White_rectangle_1_k0jjem.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_440,c_pad,b_white,q_auto,f_auto/Emerald_green_trapeze_1_wsf6hm.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Emerald_green_trapeze_1_wsf6hm.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_440,c_pad,b_white,q_auto,f_auto/Rose_gold_half_moon_1_ubcvyo.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Rose_gold_half_moon_1_ubcvyo.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_440,c_pad,b_white,q_auto,f_auto/Clear_rectangle_1_keun1e.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Clear_rectangle_1_keun1e.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_440,c_pad,b_white,q_auto,f_auto/Turquoise_trapeze_1_mckfrc.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Turquoise_trapeze_1_mckfrc.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_600,c_pad,b_rgb:f5f0e8,q_auto,f_auto/Cover_silver_Magen_David_with_name_adq1oi.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Cover_silver_Magen_David_with_name_adq1oi.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,h_600,c_pad,b_auto:border,q_auto,f_auto/Jerusalem_and_lion_horn_cf0ysz.jpg</image:loc></image:image>
@@ -8873,8 +8849,8 @@
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Black_high_cup_gold_1_cac44i.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/Ceramic_cup_menorah_white_background_kvyw2b.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Ceramic_cup_menorah_white_background_kvyw2b.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/Orange_plate_cup_white_background_hmvdcr.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Orange_plate_cup_white_background_hmvdcr.jpg</image:loc></image:image>
+    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/Colorful_cup_2_qsmx5h.jpg</image:loc></image:image>
+    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Colorful_cup_2_qsmx5h.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://shermanartworks.com/he/shabbat-candlesticks-guide.html</loc>
@@ -9502,8 +9478,8 @@
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Kudu_menorah_joe2bm.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/2510F8BA-2BF5-4BB0-B67F-C9AFB537F6C8_jpx0wa.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/2510F8BA-2BF5-4BB0-B67F-C9AFB537F6C8_jpx0wa.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/goblet-menorah_va4q5g.jpg</image:loc></image:image>
-    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/goblet-menorah_va4q5g.jpg</image:loc></image:image>
+    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/Menorah_cup1_pjzd3s.jpg</image:loc></image:image>
+    <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Menorah_cup1_pjzd3s.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/w_600,c_fit,q_auto,f_auto/Ceramic_cup_menorah_white_background_kvyw2b.jpg</image:loc></image:image>
     <image:image><image:loc>https://res.cloudinary.com/doesupaf9/image/upload/q_auto,f_auto/Ceramic_cup_menorah_white_background_kvyw2b.jpg</image:loc></image:image>
   </url>

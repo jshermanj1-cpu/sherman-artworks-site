@@ -1314,11 +1314,42 @@ function _injectModalCartBtn() {
   ctaStack.insertBefore(btn, ctaStack.firstChild);
 }
 
+// The price on the Add to Cart button itself. The button stays pinned in view
+// while the price row can scroll out of it, so the figure goes where the click
+// is. It copies #modalPrice, which every window already keeps current, and
+// stays empty until a sized product has its size: "from" is not a price to buy at.
+function _syncCtaPrice() {
+  var btn = document.getElementById('modalAddCartCta');
+  var priceEl = document.getElementById('modalPrice');
+  if (!btn || !priceEl) return;
+  var tag = btn.querySelector('.cta-price');
+  if (!tag) {
+    tag = document.createElement('span');
+    tag.className = 'cta-price';
+    tag.dir = 'ltr';
+    btn.appendChild(tag);
+  }
+  var idx = _openModalIdx();
+  var p = typeof PRODUCTS !== 'undefined' && idx != null ? PRODUCTS[idx] : null;
+  var sized = p && p.sizes && p.sizes.length;
+  var picked = sized && typeof currentSizeIdx !== 'undefined' && p.sizes[currentSizeIdx];
+  var now = priceEl.querySelector('.now-price') || priceEl.firstChild;
+  tag.textContent = p && now && (!sized || picked) ? now.textContent.trim() : '';
+}
+
+function _watchModalPrice() {
+  var priceEl = document.getElementById('modalPrice');
+  if (!priceEl || typeof MutationObserver === 'undefined') return;
+  new MutationObserver(_syncCtaPrice).observe(priceEl, { childList: true });
+  _syncCtaPrice();
+}
+
 // ── INIT ───────────────────────────────────────────────────────
 document.addEventListener('DOMContentLoaded', function () {
   _injectCartDrawer();
   _injectCartBtn();
   _injectModalCartBtn();
+  _watchModalPrice();
   // Re-run setLang to translate freshly injected data-t elements
   if (typeof setLang === 'function' && typeof currentLang !== 'undefined') {
     setLang(currentLang);

@@ -135,10 +135,15 @@ def size_slug(label):
     return re.sub(r"[^a-z0-9]+", "-", str(label).lower()).strip("-")
 
 
-def product_link(product, lang="en"):
-    page = product["pages"][0]
+def product_link(product, lang="en", variant=None):
+    """The product's own page (_product_pages.py), opened on the listed size.
+
+    Until 2026-12-29 every size of a product shared one <category>.html#<id>
+    link, so a $965 listing opened with no size picked and "from $180".
+    """
     prefix = "he/" if lang == "he" else ""
-    return f"{BASE_URL}/{prefix}{page}#{product['id']}"
+    query = f"?variant={variant}" if variant else ""
+    return f"{BASE_URL}/{prefix}products/{product['id']}.html{query}"
 
 
 FEED_SUFFIX = " | Handmade in Israel"
@@ -543,7 +548,7 @@ def item_lines(product, size, market):
         tag("id", item_id),
         tag("title", title),
         tag("description", feed_description(product, hebrew)),
-        tag("link", product_link(product, market.lang)),
+        tag("link", product_link(product, market.lang, item_id if size else None)),
         tag("image_link", f"{CDN}/w_1200,q_auto:good/{product['photos'][0]}.jpg"),
     ]
     for photo in product["photos"][1:]:

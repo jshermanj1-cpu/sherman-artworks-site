@@ -39,7 +39,7 @@ twenty-five invariants across every page in both languages:
 - house copy rule: plain hyphens only, no em or en dashes
 - house copy rule: the word "sterling" never appears
 - house copy rule: nothing claims free shipping
-- every feed item resolves to a product on its landing page
+- every feed item resolves to a product on its landing page, opened on its size
 - each feed quotes one currency: shekels for Israel, dollars for the US
 - every feed price matches its landing page
 - static cards match `data/products.json`

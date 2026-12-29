@@ -38,10 +38,11 @@ Two kinds of page:
     payments Worker reprices). The window's content is also written out here
     as plain HTML, which is all a crawler that does not run JavaScript sees.
 
-What it does not change: the category pages' JSON-LD and the Merchant Center
-feeds still point at <category>.html#<id>. The owner asked for the feed links
-to stay put until the menorah Shopping ads end (14 Nov 2026); the guard "Feed
-items resolve to a product on their landing page" depends on that pairing.
+The Merchant Center feeds link here (since 29 Dec 2026), one address per size:
+products/<id>.html?variant=<feed id> opens with that size picked, and the same
+address is that size's offer url in the JSON-LD. The guard "Feed items resolve
+to a product on their landing page" checks the pairing. The category pages'
+JSON-LD still points at <category>.html#<id>, and those links keep working.
 
 Menorah prices follow _hanukkah_sale like the cards, so the chain run after the
 sale ends puts the regular price back here too. Wording comes from the category
@@ -119,6 +120,21 @@ ABOUT = {
                           "he": ("על הפריט", "לכל הקרניים וגביעי הקרן")},
 }
 
+# Search descriptions for products whose copy opens with the same words as
+# another's: cut to a snippet, both would read the same.
+SEARCH_DESC = {
+    "jerusalem-crown-wine-horn": {
+        "en": "Wine horn with a gold-tone crown on its wire-wrapped tip and JERUSALEM in raised gold-tone letters. "
+              "Natural horn plated in 925 silver, on a silver chain.",
+        "he": "קרן יין עם כתר בגוון זהב על קצה עטוף בחוטי כסף, והכיתוב JERUSALEM באותיות בולטות בגוון זהב. "
+              "קרן טבעית בציפוי כסף 925, עם שרשרת כסף."},
+    "jerusalem-letters-wine-horn": {
+        "en": "Wine horn with JERUSALEM in raised gold-tone letters over a Jerusalem-stone texture and a coiled silver tip. "
+              "Natural horn plated in 925 silver, on a silver chain.",
+        "he": "קרן יין עם הכיתוב JERUSALEM באותיות בולטות בגוון זהב על רקע אבני ירושלים, וקצה בליפוף כסף. "
+              "קרן טבעית בציפוי כסף 925, עם שרשרת כסף."},
+}
+
 # Where a category page keeps its catalogue when it is not inline.
 CATALOG_JS = {"shofars.html": "js/shofar-products.js", "havdalah-sets.html": "js/havdalah-sets.js"}
 
@@ -137,6 +153,11 @@ CSS = """
     .pp-inner .modal-main-img { max-height: 70vh; }
     .pp-inner .modal-info { max-height: none; overflow: visible; }
     .pp-inner .modal-name { font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
+    /* The price sits under the name: a click from a Shopping listing has to land
+       on its price without scrolling. */
+    .pp-inner .modal-name, .pp-inner .modal-name-alt { order: -2; }
+    .pp-inner .modal-specs { order: -1; margin-bottom: 1rem; }
+    .pp-inner .modal-cta-stack { margin-top: 1rem; }
     a.variant-size-option, a.variant-color-option { display: block; text-decoration: none; color: inherit; }
     a.variant-size-option[aria-current="page"] .variant-size-content,
     a.variant-color-option[aria-current="page"] { border-color: var(--gold); background: #faf7f2; box-shadow: 0 0 0 1px var(--gold); }
@@ -193,6 +214,28 @@ WINDOW_SCRIPT = """<script>
 // window code above is the shop page's own, so the price, the options and Add
 // to Cart work exactly as they do in the window there.
 currentModalIdx = PRODUCTS.findIndex(function (p) { return p.id === %(id)s; });
+// ?variant=<feed id> opens the page on that size: a Shopping listing is one size
+// at one price, and the click has to land on both. An id this product does not
+// have picks nothing. The address follows the shopper's own choice, so a reload,
+// a shared link and the language toggle keep it.
+(function () {
+  var p = PRODUCTS[currentModalIdx];
+  if (!p || !p.sizes || !p.sizes.length) return;
+  function variantId(size) {
+    return p.id + '-' + String(size.label).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+  var wanted = new URLSearchParams(location.search).get('variant');
+  var i = p.sizes.findIndex(function (s) { return variantId(s) === wanted; });
+  if (i >= 0) currentSizeIdx = i;
+  document.addEventListener('change', function (e) {
+    if (e.target.id !== 'modalSize' && e.target.name !== 'modalSizeOption') return;
+    var params = new URLSearchParams(location.search);
+    var size = p.sizes[currentSizeIdx];
+    if (size) params.set('variant', variantId(size)); else params.delete('variant');
+    var query = params.toString();
+    history.replaceState(null, '', location.pathname + (query ? '?' + query : '') + location.hash);
+  });
+})();
 // Any other product opens on its own page; this one is already open.
 function openModal(idx) {
   if (PRODUCTS[idx] && idx !== currentModalIdx) location.href = productPageUrl(PRODUCTS[idx]);
@@ -493,7 +536,9 @@ def head_block(p, lang):
     title = f"{nm} | {t['brand']}"
     if len(title) > 70:  # Bing flags longer titles; the name alone carries the page
         title = nm
-    if lang == "he":
+    if p["id"] in SEARCH_DESC:
+        desc = SEARCH_DESC[p["id"]][lang]
+    elif lang == "he":
         desc = meta_description(p["description_he"])
         if len(desc) < 70:
             desc = f"{desc} {HE_DESC_TAIL}"
@@ -577,9 +622,10 @@ def new_head(out, p, lang, ld):
 
 
 def twin_toggles(out, p, landing):
-    """Language toggles go to this product's twin, not the category page's."""
-    out = out.replace(f"location.href='/he/{landing}'", f"location.href='{page_path(p, 'he')}'")
-    return out.replace(f"location.href='/{landing}'", f"location.href='{page_path(p, 'en')}'")
+    """Language toggles go to this product's twin, not the category page's, with
+    the size picked (?variant=) carried across."""
+    out = out.replace(f"location.href='/he/{landing}'", f"location.href='{page_path(p, 'he')}'+location.search")
+    return out.replace(f"location.href='/{landing}'", f"location.href='{page_path(p, 'en')}'+location.search")
 
 
 def build(p, products, lang, landing_src, shape_src, d, s):
@@ -868,7 +914,8 @@ def product_node(p, lang, base):
     # page and the feed quote the same prices under the same skus.
     offers = copy.deepcopy(base["offers"])
     for offer in offers if isinstance(offers, list) else [offers]:
-        offer["url"] = url
+        # A size's offer is keyed by its feed id, and its address picks that size.
+        offer["url"] = f"{url}?variant={offer['sku']}" if p.get("sizes") else url
         offer.setdefault("seller", {"@id": f"{BASE}/#seller"})
         offer.setdefault("itemCondition", "https://schema.org/NewCondition")
     node["offers"] = offers
