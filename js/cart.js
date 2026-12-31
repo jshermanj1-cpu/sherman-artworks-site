@@ -126,11 +126,13 @@ function _quoteEntry(q) {
 
 // Adds a quote, or refreshes it when it is already in the cart. Never adds to
 // the quantity: a quote is an offer for the quantity it was written for, and
-// the Worker refuses any other.
-function addQuoteToCart(q, openDrawer) {
+// the Worker refuses any other. `comment` is the customer's own note from the
+// quote page; left undefined, a comment already on the line is kept.
+function addQuoteToCart(q, openDrawer, comment) {
   var items = getCart();
   var entry = _quoteEntry(q);
   var existing = items.find(function (i) { return _cartKey(i) === entry.key; });
+  _setQuoteLineComment(entry, comment === undefined ? _quoteLineComment(existing) : comment);
   if (existing) Object.assign(existing, entry);
   else items.push(entry);
   _saveCart(items);
@@ -140,6 +142,33 @@ function addQuoteToCart(q, openDrawer) {
     trackGA4('add_to_cart', { currency: gaCur, value: gaItem.price * gaItem.quantity, items: [gaItem] });
   }
   if (openDrawer !== false) openCartDrawer();
+}
+
+// The one part of a quote line that is the customer's and not the Worker's, so
+// every refresh from the Worker has to carry it over.
+function _quoteLineComment(item) {
+  return (item && item.meta && item.meta.comment) || '';
+}
+
+function _setQuoteLineComment(entry, comment) {
+  var text = String(comment || '').trim();
+  if (text) entry.meta.comment = text;
+  else delete entry.meta.comment;
+}
+
+function getQuoteComment(id) {
+  return _quoteLineComment(getCart().find(function (i) { return _quoteId(i) === id; }));
+}
+
+// Saves a comment as it is typed, for a quote already in the cart. Deliberately
+// does not fire sa:cart-change: that repaints the quote page, which would take
+// the box out from under the person typing in it.
+function saveQuoteComment(id, comment) {
+  var items = getCart();
+  var item = items.find(function (i) { return _quoteId(i) === id; });
+  if (!item || !item.meta) return;
+  _setQuoteLineComment(item, comment);
+  localStorage.setItem(CART_KEY, JSON.stringify(items));
 }
 
 function cartHasQuote(id) {
@@ -169,7 +198,9 @@ function syncQuoteLine(id, q) {
   for (var i = 0; i < items.length; i++) { if (_quoteId(items[i]) === id) { idx = i; break; } }
   if (idx < 0) return;
   if (q && q.state === 'open') {
-    var merged = Object.assign({}, items[idx], _quoteEntry(q));
+    var fresh = _quoteEntry(q);
+    _setQuoteLineComment(fresh, _quoteLineComment(items[idx]));
+    var merged = Object.assign({}, items[idx], fresh);
     // Saving fires sa:cart-change and repaints the page, so only when it differs.
     if (JSON.stringify(merged) === JSON.stringify(items[idx])) return;
     items[idx] = merged;
