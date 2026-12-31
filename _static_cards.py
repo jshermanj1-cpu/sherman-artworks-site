@@ -89,7 +89,7 @@ def has_page(p):
 def own_card(p):
     """Whether a product gets a card of its own in the shop grids.
 
-    A thin glass candlestick photographed in one tone only is sold in the other
+    A thin or double-sided glass candlestick photographed in one tone only is sold in the other
     tone with the same photos, and "photos_show" names the tone they show. It
     is chosen in the product window and has its own page, whose description says
     what the photos show. A card, or a feed item (_merchant_feed.py), would

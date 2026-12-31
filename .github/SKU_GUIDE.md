@@ -26,7 +26,7 @@ similar suffix to a product with one sellable configuration.
 
 | Category | Code | Next unassigned number |
 |---|---:|---:|
-| Candlesticks | `CS` | `051` |
+| Candlesticks | `CS` | `061` |
 | Horns & Horn Goblets | `HG` | `019` |
 | Kiddush Cups | `KC` | `039` |
 | Trays & Bowls | `TB` | `016` |
@@ -177,6 +177,16 @@ configurations. They are permanent once migrated into the product data.
 | `SAW-CS-048` | `thin-turquoise-gold-candlesticks` | Gold-Tone Turquoise Thin Glass Candlesticks | `-S`, `-M`, `-L` |
 | `SAW-CS-049` | `thin-turquoise-green-gold-candlesticks` | Gold-Tone Turquoise Green Thin Glass Candlesticks | `-S`, `-M`, `-L` |
 | `SAW-CS-050` | `thin-turquoise-green-silver-candlesticks` | Silver-Tone Turquoise Green Thin Glass Candlesticks | `-S`, `-M`, `-L` |
+| `SAW-CS-051` | `double-sided-red-gold-candlesticks` | Gold-Tone Red Double-Sided Glass Candlesticks | None |
+| `SAW-CS-052` | `double-sided-red-silver-candlesticks` | Silver-Tone Red Double-Sided Glass Candlesticks | None |
+| `SAW-CS-053` | `double-sided-multicolor-gold-candlesticks` | Gold-Tone Multicolor Double-Sided Glass Candlesticks | None |
+| `SAW-CS-054` | `double-sided-multicolor-silver-candlesticks` | Silver-Tone Multicolor Double-Sided Glass Candlesticks | None |
+| `SAW-CS-055` | `double-sided-clear-black-silver-candlesticks` | Silver-Tone Clear and Black Double-Sided Glass Candlesticks | None |
+| `SAW-CS-056` | `double-sided-clear-black-gold-candlesticks` | Gold-Tone Clear and Black Double-Sided Glass Candlesticks | None |
+| `SAW-CS-057` | `double-sided-clear-silver-candlesticks` | Silver-Tone Clear Double-Sided Glass Candlesticks | None |
+| `SAW-CS-058` | `double-sided-clear-gold-candlesticks` | Gold-Tone Clear Double-Sided Glass Candlesticks | None |
+| `SAW-CS-059` | `double-sided-brushstroke-silver-candlesticks` | Silver-Tone Blue and White Brushstroke Double-Sided Glass Candlesticks | None |
+| `SAW-CS-060` | `double-sided-brushstroke-gold-candlesticks` | Gold-Tone Blue and White Brushstroke Double-Sided Glass Candlesticks | None |
 
 ### Horns & Horn Goblets (`HG`)
 

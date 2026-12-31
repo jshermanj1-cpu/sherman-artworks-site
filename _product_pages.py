@@ -951,9 +951,12 @@ def category_node(p, ctx, lang):
     if not twin:
         raise RuntimeError(f"{lang} {ctx['landing']}: no structured data for {p['id']}")
     node = json.loads(json.dumps(nodes[twin["id"]]).replace(twin["id"], p["id"]).replace(twin["sku"], p["sku"]))
-    if [o["mpn"] for o in node["offers"]] != [s["sku"] for s in p["sizes"]]:
+    # One offer per size, or a single offer where the product has no sizes.
+    offers = node["offers"] if isinstance(node["offers"], list) else [node["offers"]]
+    sizes = p.get("sizes") or [p]
+    if [o["mpn"] for o in offers] != [s["sku"] for s in sizes]:
         raise RuntimeError(f"{p['id']}: its sizes differ from {twin['id']}'s")
-    for offer, size in zip(node["offers"], p["sizes"]):
+    for offer, size in zip(offers, sizes):
         offer["price"] = str(size["price_ils"])
     return node
 
